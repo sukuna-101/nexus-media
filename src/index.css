@@ -1,0 +1,343 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Radius & Elevation System */
+  --nm-radius-sm: 0.5rem;
+  --nm-radius-md: 0.75rem;
+  --nm-radius-lg: 1rem;
+  --nm-transition-fast: 150ms cubic-bezier(0.16, 1, 0.3, 1);
+  --nm-transition-base: 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  --nm-density-pad: 1rem;
+
+  /* Default: Dark Romance Palette (resolved & updated dynamically at runtime via Theme Studio) */
+  --nm-bg: #0A090B;
+  --nm-bg-ambient: radial-gradient(ellipse 80% 45% at 50% -10%, rgba(176, 0, 32, 0.14), transparent 70%);
+  --nm-surface: #141215;
+  --nm-surface-elevated: #1D1619;
+  --nm-surface-muted: #100E11;
+  --nm-card-bg: #141215;
+  --nm-glass: rgba(16, 14, 17, 0.88);
+  --nm-border: rgba(176, 0, 32, 0.32);
+  --nm-border-subtle: rgba(232, 224, 224, 0.08);
+  --nm-text: #ECE5E5;
+  --nm-text-secondary: #B2A3A5;
+  --nm-text-muted: #847577;
+  --nm-accent: #B00020;
+  --nm-accent-deep: #680012;
+  --nm-accent-bright: #FF2E4C;
+  --nm-accent-soft: rgba(176, 0, 32, 0.16);
+  --nm-accent-contrast: #FFFFFF;
+  --nm-accent-btn-text: #FFFFFF;
+  --nm-slider-track: #2E1B20;
+  --nm-shadow-sm: 0 4px 14px rgba(0, 0, 0, 0.38);
+  --nm-shadow: 0 18px 44px rgba(0, 0, 0, 0.65);
+  --nm-glow: 0 0 20px rgba(255, 46, 76, 0.25);
+
+  /* Semantic Status Tokens */
+  --nm-success: #34D399;
+  --nm-success-bg: rgba(16, 185, 129, 0.14);
+  --nm-warning: #FBBF24;
+  --nm-warning-bg: rgba(245, 158, 11, 0.14);
+  --nm-error: #FB7185;
+  --nm-error-bg: rgba(225, 29, 72, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: calc(16px * var(--nm-font-scale, 1));
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--nm-bg);
+  color: var(--nm-text);
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--nm-transition-base), color var(--nm-transition-base);
+}
+
+body {
+  background-image: var(--nm-bg-ambient);
+  background-attachment: fixed;
+}
+
+[data-backdrop="solid"] body {
+  background-image: none;
+}
+
+.nm-card {
+  background: var(--nm-card-bg);
+  border-radius: var(--nm-radius-lg);
+  box-shadow: var(--nm-shadow-sm);
+  transition:
+    background-color var(--nm-transition-base),
+    border-color var(--nm-transition-base),
+    color var(--nm-transition-base);
+}
+
+[data-card-style="glass"] .nm-card {
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Accessible high-visibility focus rings across both themes */
+:focus-visible {
+  outline: 2px solid var(--nm-accent-bright);
+  outline-offset: 2px;
+}
+
+button,
+a,
+select,
+input {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Safe area helpers for mobile notches & gesture bars */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Ornamental hairline divider with subtle diamond/rose center */
+.nm-ornament-rule {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.nm-ornament-rule::before,
+.nm-ornament-rule::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--nm-border), transparent);
+}
+
+/* Custom vertical equalizer range slider */
+.nm-eq-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 22px;
+  height: 112px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.nm-eq-slider::-webkit-slider-runnable-track {
+  width: 4px;
+  background: var(--nm-slider-track);
+  border-radius: 999px;
+}
+
+.nm-eq-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--nm-accent-bright);
+  border: 1px solid var(--nm-accent);
+  margin-left: -5px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  transition: transform var(--nm-transition-fast);
+}
+
+.nm-eq-slider:hover::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+
+.nm-eq-slider::-moz-range-track {
+  width: 4px;
+  background: var(--nm-slider-track);
+  border-radius: 999px;
+}
+
+.nm-eq-slider::-moz-range-thumb {
+  width: 14px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--nm-accent-bright);
+  border: 1px solid var(--nm-accent);
+}
+
+/* Horizontal range input */
+.nm-range {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--nm-slider-track);
+  cursor: pointer;
+}
+
+.nm-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--nm-accent-bright);
+  border: 2px solid var(--nm-surface);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.35);
+  transition: transform var(--nm-transition-fast);
+}
+
+.nm-range:hover::-webkit-slider-thumb {
+  transform: scale(1.15);
+}
+
+.nm-range::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 999px;
+  background: var(--nm-accent-bright);
+  border: 2px solid var(--nm-surface);
+}
+
+/* Smooth fade-slide micro-animation for view switches & dialogs */
+@keyframes nmFadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nmStepComplete {
+  0% {
+    transform: scale(0.97);
+  }
+  60% {
+    transform: scale(1.015);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.nm-animate-in {
+  animation: nmFadeSlideIn 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nm-step-complete {
+  animation: nmStepComplete 240ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.nm-card-interactive {
+  transition:
+    transform var(--nm-transition-fast),
+    border-color var(--nm-transition-fast),
+    box-shadow var(--nm-transition-fast),
+    background-color var(--nm-transition-base);
+}
+
+.nm-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--nm-shadow);
+}
+
+.nm-card-interactive:active {
+  transform: translateY(0) scale(0.99);
+}
+
+.nm-btn-press {
+  transition:
+    transform var(--nm-transition-fast),
+    opacity var(--nm-transition-fast),
+    background-color var(--nm-transition-fast);
+}
+
+.nm-btn-press:hover {
+  opacity: 0.92;
+}
+
+.nm-btn-press:active {
+  transform: scale(0.97);
+}
+
+.nm-drop-active {
+  transform: scale(1.01);
+  box-shadow: var(--nm-glow);
+}
+
+.nm-theme-surface {
+  transition:
+    background-color var(--nm-transition-base),
+    border-color var(--nm-transition-base),
+    color var(--nm-transition-base),
+    box-shadow var(--nm-transition-base);
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--nm-border);
+  border-radius: 999px;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Respect both OS prefers-reduced-motion AND user Settings toggle */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+[data-animations="false"] *,
+[data-animations="false"] *::before,
+[data-animations="false"] *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}

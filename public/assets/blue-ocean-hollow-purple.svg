@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="hp-core" cx="50%" cy="50%" r="48%">
+      <stop offset="0%" stop-color="#E9D5FF" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#9333EA" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#1D4ED8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#060917" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hp-blue" cx="28%" cy="44%" r="36%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="60%" stop-color="#075B9A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#060917" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hp-red" cx="72%" cy="56%" r="36%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.55"/>
+      <stop offset="60%" stop-color="#7046D9" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#060917" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="600" fill="#060917"/>
+  <rect width="1200" height="600" fill="url(#hp-blue)"/>
+  <rect width="1200" height="600" fill="url(#hp-red)"/>
+  <circle cx="600" cy="300" r="240" fill="url(#hp-core)"/>
+  <g fill="none" stroke-opacity="0.35">
+    <circle cx="600" cy="300" r="145" stroke="#A855F7" stroke-width="2.5"/>
+    <circle cx="600" cy="300" r="205" stroke="#28A9FF" stroke-width="1.5" stroke-dasharray="10 8"/>
+    <circle cx="600" cy="300" r="270" stroke="#7046D9" stroke-width="1"/>
+  </g>
+</svg>

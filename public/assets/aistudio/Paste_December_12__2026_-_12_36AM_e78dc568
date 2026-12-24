@@ -1,0 +1,1458 @@
+# NEXUS MEDIA — PROJETO DE TRANSFORMAÇÃO TOTAL, SUPEREVOLUÇÃO E SISTEMA INTELIGENTE DE ARQUIVOS
+
+## MISSÃO PRINCIPAL
+
+Você está trabalhando no projeto real NEXUS MEDIA.
+
+Quero transformar o NEXUS MEDIA em uma plataforma multimídia premium, extremamente bonita, completa, inteligente, rápida, organizada, moderna e confiável.
+
+Não quero uma simples atualização de interface. Quero uma evolução completa do produto, envolvendo absolutamente todas as áreas:
+
+- Design e identidade visual.
+- Experiência do usuário.
+- Desktop.
+- Mobile.
+- Tablets.
+- Biblioteca multimídia.
+- Gerenciamento de arquivos.
+- Player de música.
+- Player de vídeo.
+- Galeria de imagens.
+- Central de documentos.
+- Central de downloads.
+- Importação automática.
+- Organização inteligente.
+- Sistema de pastas.
+- Pesquisa.
+- Filtros.
+- Favoritos.
+- Playlists.
+- Coleções.
+- Histórico.
+- Equalizador.
+- Audio Lab.
+- Visualizadores.
+- Configurações.
+- Armazenamento.
+- Backup.
+- Sincronização.
+- PWA.
+- Integração nativa com Android.
+- Compatibilidade com iOS.
+- Desempenho.
+- Segurança.
+- Acessibilidade.
+- Estabilidade.
+- Testes.
+
+**IMPORTANTE: implemente as melhorias no projeto real. Não quero apenas um relatório, uma demonstração visual ou um protótipo. Quero que você trabalhe no código existente e entregue a aplicação melhorada.**
+
+Não reconstrua tudo desnecessariamente. Preserve os recursos existentes, melhore sua implementação e amplie as possibilidades do produto.
+
+---
+
+# PARTE 1 — AUDITORIA E COMPREENSÃO COMPLETA
+
+Antes de realizar modificações, analise todo o projeto.
+
+Considere especialmente os arquivos e módulos existentes:
+
+- src/App.tsx
+- src/index.css
+- src/context/NexusContext.tsx
+- src/services/storageDb.ts
+- src/services/audioEngine.ts
+- src/utils/classifier.ts
+- src/utils/eqPresets.ts
+- src/utils/i18n.ts
+- src/components/HomeView.tsx
+- src/components/LibraryViews.tsx
+- src/components/Sidebar.tsx
+- src/components/TopBar.tsx
+- src/components/MobileShell.tsx
+- src/components/BottomPlayerBar.tsx
+- src/components/NowPlayingPanel.tsx
+- src/components/QueueDrawer.tsx
+- src/components/DownloadCenterView.tsx
+- src/components/MediaHubView.tsx
+- src/components/AudioLabView.tsx
+- src/components/EqualizerPanel.tsx
+- src/components/VisualizerCanvas.tsx
+- src/components/SettingsView.tsx
+- src/components/VideoAndPreviewModal.tsx
+- src/components/ConfirmDialog.tsx
+- src/hooks/usePWAInstall.ts
+- src/hooks/useOnlineStatus.ts
+- src/types/media.ts
+- src/data/seedLibrary.ts
+
+Analise também o manifesto PWA, service worker, configurações Vite, CSS, imagens, ícones, dependências e demais arquivos.
+
+Identifique:
+- Problemas visuais.
+- Componentes duplicados.
+- Componentes excessivamente grandes.
+- Código desnecessário.
+- Funcionalidades incompletas.
+- Estados incorretos.
+- Erros de persistência.
+- Falhas de importação.
+- Problemas de reprodução.
+- Problemas de compatibilidade.
+- Problemas de desempenho.
+- Problemas de acessibilidade.
+- Problemas de segurança.
+- Recursos que aparecem como disponíveis, mas não funcionam.
+
+Crie um plano de execução e implemente as melhorias progressivamente.
+
+Não declare que um recurso está funcionando sem testá-lo.
+
+---
+
+# PARTE 2 — NOVA EXPERIÊNCIA VISUAL PREMIUM
+
+Quero que o NEXUS MEDIA tenha uma identidade visual própria, reconhecível e sofisticada.
+
+A aparência precisa ser muito superior a um template comum de streaming.
+
+A interface deve transmitir:
+- Exclusividade.
+- Elegância.
+- Tecnologia.
+- Personalidade.
+- Modernidade.
+- Organização.
+- Sofisticação.
+- Qualidade comercial.
+- Conforto visual.
+
+Crie um Design System completo.
+
+Padronize:
+- Cores.
+- Tipografia.
+- Escala de espaçamento.
+- Bordas.
+- Sombras.
+- Raios.
+- Elevação.
+- Ícones.
+- Botões.
+- Campos.
+- Cards.
+- Menus.
+- Modais.
+- Tooltips.
+- Notificações.
+- Animações.
+- Estados interativos.
+
+Utilize variáveis CSS centralizadas.
+
+Todos os componentes precisam respeitar o sistema de design.
+
+## 2.1 Tema Dark Romance
+
+Evolua o tema Dark Romance.
+
+Características:
+- Preto profundo.
+- Grafite.
+- Vermelho vinho.
+- Bordô.
+- Vermelho escuro.
+- Detalhes metálicos.
+- Rosas ornamentais.
+- Texturas sutis.
+- Iluminação discreta.
+- Profundidade visual.
+- Contraste elegante.
+
+Crie:
+- Fundos com camadas.
+- Cards com acabamento premium.
+- Sidebar sofisticada.
+- Cabeçalho refinado.
+- Botões exclusivos.
+- Indicadores ativos.
+- Player personalizado.
+- Equalizador vermelho.
+- Visualizador temático.
+- Modais elegantes.
+- Menus com acabamento refinado.
+- Banners cinematográficos.
+
+As rosas devem ser utilizadas de maneira elegante, sem poluir a interface.
+
+## 2.2 Tema Johan Liebert
+
+Evolua o tema Johan Liebert.
+
+Características:
+- Marfim.
+- Bege.
+- Creme.
+- Branco quente.
+- Preto.
+- Grafite.
+- Dourado discreto.
+- Tipografia editorial.
+- Texturas de papel.
+- Linhas finas.
+- Sombras suaves.
+- Minimalismo clássico.
+
+Crie:
+- Superfícies sofisticadas.
+- Cards editoriais.
+- Botões refinados.
+- Cabeçalho clássico.
+- Sidebar elegante.
+- Player personalizado.
+- Equalizador adaptado.
+- Detalhes ornamentais discretos.
+- Banners exclusivos.
+- Tipografia com hierarquia refinada.
+
+Não faça esse tema parecer apenas uma versão clara do Dark Romance. Os dois devem ter personalidades próprias.
+
+## 2.3 Troca de temas
+
+- Transição suave.
+- Troca instantânea.
+- Persistência.
+- Nenhuma página parcialmente tematizada.
+- Nenhum elemento com cores incorretas.
+- Adaptação de imagens, ícones, bordas e sombras.
+- Prévia dos temas nas configurações.
+
+---
+
+# PARTE 3 — REDESIGN COMPLETO DO DESKTOP
+
+Transforme o desktop em uma interface profissional.
+
+## Sidebar
+
+- Logotipo mais marcante.
+- Navegação agrupada.
+- Indicador ativo elegante.
+- Ícones padronizados.
+- Tooltips.
+- Indicadores de quantidade.
+- Animações discretas.
+- Opção recolhida.
+- Opção expandida.
+- Espaçamento consistente.
+- Separação de ferramentas e biblioteca.
+
+## TopBar
+
+- Pesquisa moderna.
+- Atalhos de teclado.
+- Importação destacada.
+- Notificações.
+- Perfil.
+- Configurações.
+- Troca de tema.
+- Ações rápidas.
+- Comportamento adaptativo.
+
+## Distribuição dos painéis
+
+Reorganize o App.tsx para que o conteúdo principal não fique apertado.
+
+Crie layouts inteligentes:
+
+- Ultrawide: conteúdo principal, painel de reprodução e ferramentas laterais.
+- Desktop: conteúdo e painel secundário.
+- Notebook: painéis recolhíveis.
+- Tablet: duas áreas adaptativas.
+- Mobile: estrutura independente.
+
+Permita controlar a visibilidade dos painéis.
+
+## Conteúdo
+
+Melhore:
+- Proporções.
+- Larguras.
+- Alturas.
+- Margens.
+- Alinhamento.
+- Hierarquia.
+- Espaçamento.
+- Grades.
+- Capas.
+- Títulos.
+- Metadados.
+- Estados selecionados.
+- Rolagem.
+
+Não deixe conteúdo excessivamente estreito nem esticado.
+
+---
+
+# PARTE 4 — REDESIGN COMPLETO DO MOBILE
+
+O mobile precisa ser uma experiência de primeira classe.
+
+Não quero um desktop reduzido.
+
+Crie layouts específicos para:
+- Celulares compactos.
+- Celulares grandes.
+- Tablets.
+- Orientação vertical.
+- Orientação horizontal.
+
+## Navegação
+
+Melhore a navegação inferior.
+
+Crie acesso rápido a:
+- Início.
+- Biblioteca.
+- Pesquisa.
+- Downloads.
+- Arquivos.
+- Ferramentas.
+
+Utilize uma organização inteligente para que as opções não ocupem toda a tela.
+
+Crie um menu secundário para as ferramentas complementares.
+
+## Cabeçalho
+
+- Compacto.
+- Elegante.
+- Pesquisa acessível.
+- Ações rápidas.
+- Perfil.
+- Troca de tema.
+- Melhor aproveitamento vertical.
+
+## Interação
+
+- Botões confortáveis.
+- Áreas de toque preferencialmente de pelo menos 44 × 44 px.
+- Feedback ao tocar.
+- Menus adaptados.
+- Bottom sheets.
+- Modais responsivos.
+- Formulários acessíveis.
+- Teclado virtual corretamente tratado.
+- Safe areas.
+- Notch.
+- Barra de navegação.
+
+Elimine rolagem horizontal indevida, sobreposições e elementos cortados.
+
+---
+
+# PARTE 5 — NOVO SISTEMA CENTRAL DE RECEBIMENTO DE ARQUIVOS DO CELULAR
+
+## ESTA É UMA DAS FUNCIONALIDADES MAIS IMPORTANTES DE TODO O PROJETO.
+
+Quero transformar o NEXUS MEDIA em um organizador central de arquivos baixados no celular.
+
+O usuário deve conseguir baixar arquivos em diferentes aplicativos e importar esses arquivos para o NEXUS MEDIA com o mínimo possível de trabalho manual.
+
+Quando um arquivo for recebido, o aplicativo deverá identificá-lo, classificá-lo, armazená-lo e apresentá-lo na categoria correta.
+
+**Quero que todo arquivo MP3 ou outro arquivo baixado no celular possa ser enviado e organizado dentro do NEXUS MEDIA.**
+
+Não quero que todos os arquivos apareçam misturados em uma única biblioteca.
+
+Quero um verdadeiro gerenciador multimídia.
+
+## 5.1 Categorias automáticas
+
+Crie uma estrutura com as seguintes categorias:
+
+### MÚSICAS E ÁUDIOS
+
+Exemplos:
+- MP3.
+- FLAC.
+- WAV.
+- AAC.
+- M4A.
+- OGG.
+- OPUS.
+- AIFF.
+- ALAC.
+- WMA.
+- Outros formatos de áudio identificados.
+
+Organizar por:
+- Artista.
+- Álbum.
+- Música.
+- Duração.
+- Gênero.
+- Data de adição.
+- Formato.
+- Tamanho.
+
+### VÍDEOS
+
+Exemplos:
+- MP4.
+- MKV.
+- MOV.
+- AVI.
+- WEBM.
+- M4V.
+- WMV.
+- FLV.
+- Outros formatos reconhecidos.
+
+Organizar por:
+- Nome.
+- Duração.
+- Resolução.
+- Tamanho.
+- Data.
+- Formato.
+- Pastas.
+
+### IMAGENS
+
+Exemplos:
+- JPG.
+- JPEG.
+- PNG.
+- WEBP.
+- GIF.
+- BMP.
+- SVG.
+- HEIC, quando houver suporte.
+- Outros formatos reconhecidos.
+
+Organizar por:
+- Data.
+- Nome.
+- Formato.
+- Tamanho.
+- Dimensões.
+- Pastas.
+- Favoritos.
+
+### DOCUMENTOS
+
+Exemplos:
+- PDF.
+- TXT.
+- DOC.
+- DOCX.
+- EPUB.
+- ODT.
+- RTF.
+- MD.
+- CSV.
+- XLS.
+- XLSX.
+- PPT.
+- PPTX.
+- SRT.
+- VTT.
+- Outros formatos identificados.
+
+Organizar por:
+- Nome.
+- Formato.
+- Tamanho.
+- Data.
+- Pastas.
+- Favoritos.
+
+### ARQUIVOS COMPACTADOS
+
+Exemplos:
+- ZIP.
+- RAR.
+- 7Z.
+- TAR.
+- GZ.
+
+Armazenar e organizar sem executar ou extrair arquivos automaticamente.
+
+### OUTROS ARQUIVOS
+
+Criar uma área para formatos desconhecidos ou não suportados.
+
+Nunca descartar silenciosamente um arquivo apenas porque o aplicativo não consegue reproduzi-lo.
+
+## 5.2 Classificação inteligente
+
+Aproveite e expanda o `src/utils/classifier.ts`.
+
+O classificador deve analisar:
+- Extensão.
+- MIME type.
+- Nome.
+- Metadados disponíveis.
+- Assinatura do arquivo, quando tecnicamente possível.
+
+Não confie exclusivamente na extensão.
+
+Crie um sistema de classificação confiável.
+
+Quando não houver certeza:
+- Marcar como categoria desconhecida.
+- Permitir classificação manual.
+- Preservar o arquivo original.
+- Não alterar sua extensão.
+- Não modificar seu conteúdo.
+
+## 5.3 Integração com downloads do próprio NEXUS MEDIA
+
+Todos os downloads realizados dentro do NEXUS MEDIA devem poder ser incorporados diretamente à biblioteca.
+
+Fluxo desejado:
+
+1. Usuário inicia um download.
+2. Sistema recebe o arquivo.
+3. Verifica se o download foi concluído.
+4. Identifica seu formato.
+5. Classifica o conteúdo.
+6. Obtém metadados disponíveis.
+7. Verifica duplicidade.
+8. Armazena o arquivo.
+9. Atualiza a biblioteca.
+10. Mostra uma notificação.
+11. O arquivo aparece na categoria correta.
+
+Criar opção nas configurações para:
+- Adicionar automaticamente downloads à biblioteca.
+- Perguntar antes de importar.
+- Apenas salvar na pasta de downloads.
+- Escolher categorias que serão importadas.
+
+Não duplicar os dados desnecessariamente.
+
+## 5.4 Android — integração real com arquivos do dispositivo
+
+Quero que o NEXUS MEDIA consiga acessar arquivos baixados por outros aplicativos, quando o usuário autorizar.
+
+A implementação deve avaliar a criação de um aplicativo Android nativo utilizando Capacitor e plugins nativos, mantendo a aplicação React existente como base da interface.
+
+### Integração com MediaStore
+
+Utilizar as APIs adequadas para localizar mídias compartilhadas:
+
+- Áudios.
+- Vídeos.
+- Imagens.
+
+Consultar os registros disponíveis no dispositivo.
+
+Não solicitar permissões excessivas.
+
+Solicitar apenas as permissões necessárias, explicando claramente sua finalidade.
+
+Respeitar as versões do Android e as políticas da Google Play.
+
+### Integração com a pasta Downloads
+
+Utilizar Storage Access Framework.
+
+Permitir que o usuário selecione a pasta Downloads ou outra pasta autorizada.
+
+Quando o usuário conceder acesso:
+- Registrar a autorização persistente quando disponível.
+- Ler os arquivos permitidos.
+- Identificar novos arquivos em reescaneamentos.
+- Importar arquivos novos.
+- Evitar duplicados.
+- Atualizar a biblioteca.
+- Preservar a localização original.
+- Informar quando a autorização expirar ou for revogada.
+
+Implementar uma rotina inteligente de atualização:
+- Ao abrir o aplicativo.
+- Ao voltar para o primeiro plano.
+- Quando o usuário solicitar atualização.
+- Em eventos nativos suportados.
+- Em tarefas de segundo plano quando o Android permitir.
+
+Não prometer monitoramento contínuo em segundo plano se o sistema operacional não garantir isso.
+
+### Importação automática
+
+Criar a opção:
+
+"IMPORTAR AUTOMATICAMENTE NOVOS ARQUIVOS"
+
+Quando ativada e autorizada:
+- Identificar novos arquivos nas pastas autorizadas.
+- Classificar.
+- Importar.
+- Atualizar a biblioteca.
+- Mostrar notificações.
+- Evitar importações repetidas.
+
+Criar opção para definir quais categorias podem ser importadas automaticamente.
+
+### Pastas Android
+
+Permitir selecionar:
+- Downloads.
+- Music.
+- Movies.
+- Pictures.
+- Documents.
+- Pastas personalizadas autorizadas.
+
+A disponibilidade de cada pasta dependerá das permissões e APIs da versão do Android.
+
+Não usar acesso total ao armazenamento quando APIs específicas forem suficientes.
+
+## 5.5 iPhone e iPad — integração com arquivos
+
+Respeite o modelo de segurança do iOS.
+
+Não tente acessar silenciosamente arquivos de outros aplicativos.
+
+Implemente:
+- Compartilhamento de arquivos para o NEXUS MEDIA.
+- Importação pelo app Arquivos.
+- Document Picker.
+- Seleção múltipla.
+- Importação de pastas quando suportada.
+- Integração com arquivos recebidos por compartilhamento.
+- Organização automática depois da importação.
+
+Quando houver uma versão nativa para iOS, avalie uma Share Extension ou integração equivalente para receber arquivos pelo menu Compartilhar.
+
+Não prometa acesso irrestrito à pasta Downloads do iPhone.
+
+## 5.6 PWA e navegadores
+
+Na versão PWA, implementar:
+- Web Share Target para arquivos compartilhados, quando suportado.
+- File Handling API onde disponível.
+- `launchQueue.setConsumer()` corretamente.
+- Entrada de arquivos compartilhados.
+- Importação múltipla.
+- File Picker.
+- Drag and Drop no desktop.
+- Seleção de pastas onde suportada.
+
+Detectar as capacidades reais do navegador.
+
+Não exibir "Disponível" quando o recurso não foi verificado.
+
+## 5.7 Interface do organizador de arquivos
+
+Criar uma nova área chamada:
+
+**NEXUS FILE MANAGER**
+
+Ela deve apresentar:
+
+- Visão geral.
+- Músicas.
+- Vídeos.
+- Imagens.
+- Documentos.
+- Arquivos compactados.
+- Outros arquivos.
+- Recentes.
+- Favoritos.
+- Downloads.
+- Pastas.
+- Importações pendentes.
+
+Criar cartões de categorias com:
+- Ícone.
+- Quantidade de arquivos.
+- Espaço ocupado.
+- Última importação.
+- Acesso rápido.
+
+Criar visualização em grade e lista.
+
+## 5.8 Painel de importações
+
+Criar uma central de acompanhamento:
+
+- Arquivos detectados.
+- Aguardando importação.
+- Em processamento.
+- Importados.
+- Duplicados.
+- Ignorados.
+- Falhas.
+- Não suportados.
+
+Mostrar progresso real.
+
+Permitir:
+- Repetir importação.
+- Cancelar operações.
+- Remover da fila.
+- Abrir o arquivo.
+- Ver detalhes.
+- Corrigir categoria manualmente.
+
+## 5.9 Preservação dos arquivos originais
+
+Por padrão, não apagar nem mover os arquivos originais do celular.
+
+O comportamento padrão deve ser importar uma cópia para o armazenamento gerenciado pelo NEXUS MEDIA.
+
+Se houver opção de mover ou excluir o original, exigir confirmação explícita e garantir que o aplicativo realmente tenha permissão.
+
+Explicar quanto espaço será utilizado.
+
+## 5.10 Deduplicação
+
+Criar sistema inteligente de duplicados.
+
+Utilizar:
+- Hash integral quando viável.
+- Tamanho.
+- Nome.
+- Tipo.
+- Metadados.
+- Outras verificações.
+
+Diferenciar:
+- Arquivo idêntico.
+- Mesmo nome, conteúdo diferente.
+- Mesmo conteúdo, nomes diferentes.
+- Possível duplicado.
+
+Nunca excluir automaticamente sem autorização.
+
+## 5.11 Privacidade
+
+Os arquivos pessoais devem permanecer locais por padrão.
+
+Não enviar músicas, fotos, vídeos ou documentos para servidores externos.
+
+Qualquer integração externa deverá exigir consentimento.
+
+---
+
+# PARTE 6 — BIBLIOTECA MULTIMÍDIA INTELIGENTE
+
+Transforme a biblioteca em um sistema completo de gerenciamento.
+
+Criar:
+- Músicas.
+- Vídeos.
+- Imagens.
+- Documentos.
+- Artistas.
+- Álbuns.
+- Playlists.
+- Pastas.
+- Favoritos.
+- Recentes.
+- Histórico.
+- Coleções inteligentes.
+
+## Organização inteligente
+
+Criar coleções automáticas:
+- Adicionados recentemente.
+- Mais reproduzidos.
+- Nunca reproduzidos.
+- Favoritos.
+- Sem capa.
+- Sem metadados.
+- Duplicados prováveis.
+- Arquivos grandes.
+- Álbuns incompletos.
+- Vídeos recentes.
+- Documentos recentes.
+
+## Cartões
+
+- Capas.
+- Miniaturas.
+- Informações.
+- Títulos.
+- Metadados.
+- Menus.
+- Favoritos.
+- Seleção múltipla.
+- Estados de reprodução.
+- Estados de importação.
+
+## Organização manual
+
+Permitir:
+- Criar pastas.
+- Criar coleções.
+- Renomear.
+- Mover entre coleções.
+- Favoritar.
+- Ordenar.
+- Filtrar.
+- Selecionar vários.
+- Excluir com confirmação.
+- Exportar.
+
+---
+
+# PARTE 7 — PLAYER DE ÁUDIO PREMIUM
+
+Transforme o player de música em uma experiência de alto nível.
+
+Melhore:
+- Reprodução.
+- Pausa.
+- Próxima.
+- Anterior.
+- Barra de progresso.
+- Volume.
+- Mudo.
+- Fila.
+- Aleatório.
+- Repetição.
+- Velocidade.
+- Atalhos.
+- Tela expandida.
+- Informações da música.
+- Capa.
+- Artista.
+- Álbum.
+- Duração.
+
+Adicionar quando tecnicamente possível:
+- Crossfade.
+- Fade in.
+- Fade out.
+- Gapless playback.
+- Retomar reprodução.
+- Histórico preciso.
+- Media Session.
+- Controles da tela de bloqueio.
+- Controles de mídia do sistema.
+
+Não apresentar controles que não funcionem.
+
+---
+
+# PARTE 8 — PLAYER DE VÍDEO
+
+Melhore profundamente o player de vídeo.
+
+- Controles.
+- Barra de progresso.
+- Tela cheia.
+- Volume.
+- Velocidade.
+- Legendas.
+- Seleção de áudio quando suportada.
+- Picture-in-Picture.
+- Proporção.
+- Informações.
+- Próximo vídeo.
+- Retomar reprodução.
+- Histórico.
+- Modo paisagem mobile.
+
+Exibir mensagens claras para codecs não suportados.
+
+Não confundir formatos de áudio e vídeo.
+
+---
+
+# PARTE 9 — GALERIA DE IMAGENS
+
+Criar uma experiência completa para imagens.
+
+- Grade de imagens.
+- Miniaturas.
+- Visualização em tela cheia.
+- Zoom.
+- Navegação anterior e próxima.
+- Apresentação de slides.
+- Favoritos.
+- Filtros.
+- Ordenação.
+- Informações.
+- Dimensões.
+- Tamanho.
+- Formato.
+- Data.
+- Pastas.
+
+Criar um visualizador elegante e rápido.
+
+Evitar carregar imagens gigantes sem necessidade.
+
+---
+
+# PARTE 10 — CENTRAL DE DOCUMENTOS
+
+Criar um gerenciador de documentos.
+
+- PDFs.
+- Textos.
+- EPUB.
+- Formatos Office quando houver suporte.
+- Legendas.
+- Arquivos de texto.
+
+Adicionar:
+- Pré-visualização.
+- Pesquisa.
+- Ordenação.
+- Favoritos.
+- Pastas.
+- Metadados.
+- Histórico.
+- Compartilhamento.
+- Exportação.
+
+Utilizar visualizadores apropriados.
+
+Não afirmar que DOCX, XLSX ou PPTX podem ser visualizados se não houver mecanismo compatível.
+
+---
+
+# PARTE 11 — AUDIO LAB AVANÇADO
+
+Transformar o Audio Lab em um diferencial.
+
+Adicionar:
+- Equalizador visual.
+- Espectro em tempo real.
+- Visualizador circular.
+- Forma de onda.
+- Presets.
+- Presets personalizados.
+- Comparação.
+- Controle de ganho.
+- Informações técnicas.
+- Indicadores de clipping.
+- Melhorias de volume.
+- Interface profissional.
+
+Melhorar o Canvas.
+
+Adaptar resolução e densidade.
+
+Suspender animações fora da tela e quando a aba estiver inativa.
+
+Evitar consumo desnecessário de CPU e bateria.
+
+---
+
+# PARTE 12 — CENTRAL DE DOWNLOADS
+
+Redesenhar e ampliar o Download Center.
+
+Criar:
+- Fila.
+- Histórico.
+- Categorias.
+- Progresso.
+- Velocidade.
+- Tempo estimado.
+- Tamanho.
+- Estado.
+- Erros.
+- Conclusões.
+- Repetição.
+- Cancelamento.
+
+Implementar pausa e retomada verdadeiras quando suportadas.
+
+Integrar os downloads ao sistema central de arquivos.
+
+Permitir:
+- Baixar e adicionar à biblioteca.
+- Baixar e manter apenas no dispositivo.
+- Escolher categoria.
+- Definir pasta de destino quando possível.
+- Gerenciar arquivos concluídos.
+
+Para arquivos grandes, avaliar gravação progressiva e mecanismos de armazenamento eficientes.
+
+Nunca acumular arquivos gigantes em memória desnecessariamente.
+
+---
+
+# PARTE 13 — PESQUISA GLOBAL
+
+Criar uma pesquisa global que encontre:
+- Músicas.
+- Artistas.
+- Álbuns.
+- Vídeos.
+- Imagens.
+- Documentos.
+- Pastas.
+- Playlists.
+- Downloads.
+
+Adicionar:
+- Sugestões.
+- Histórico.
+- Filtros.
+- Busca por categoria.
+- Ordenação.
+- Atalhos.
+- Resultados rápidos.
+- Mensagens vazias.
+- Debounce.
+- Cancelamento de requisições.
+
+---
+
+# PARTE 14 — FAVORITOS, PLAYLISTS E COLEÇÕES
+
+Melhorar:
+- Criar playlist.
+- Renomear.
+- Excluir.
+- Adicionar músicas.
+- Remover músicas.
+- Reordenar.
+- Importar playlists.
+- Exportar playlists.
+- Criar capas.
+- Criar descrições.
+- Favoritar coleções.
+
+Criar organização visual elegante.
+
+Preservar dados existentes.
+
+---
+
+# PARTE 15 — DASHBOARD E PÁGINA INICIAL
+
+Transformar a Home em um verdadeiro centro de controle.
+
+Adicionar:
+- Banner principal.
+- Acesso rápido.
+- Músicas recentes.
+- Vídeos recentes.
+- Documentos recentes.
+- Continuar reproduzindo.
+- Downloads em andamento.
+- Arquivos importados recentemente.
+- Estatísticas reais.
+- Armazenamento.
+- Favoritos.
+- Coleções inteligentes.
+
+Permitir personalização de seções.
+
+Não inventar estatísticas.
+
+---
+
+# PARTE 16 — ARMAZENAMENTO E BACKUP
+
+Melhorar profundamente o armazenamento.
+
+Utilizar IndexedDB e outras tecnologias adequadas.
+
+Criar:
+- Diagnóstico.
+- Espaço ocupado.
+- Espaço disponível.
+- Gerenciamento de arquivos.
+- Limpeza de cache.
+- Backup.
+- Restauração.
+- Exportação.
+- Importação.
+- Verificação de integridade.
+
+Corrigir o backup atual, que não inclui os blobs dos arquivos.
+
+Criar backup completo quando possível:
+- Arquivos.
+- Metadados.
+- Playlists.
+- Histórico.
+- Preferências.
+- Configurações.
+- Temas.
+- Presets.
+
+Se o backup for apenas de metadados, identificá-lo claramente.
+
+Criar restauração com verificação de integridade.
+
+Nunca sobrescrever arquivos existentes sem confirmação.
+
+---
+
+# PARTE 17 — SISTEMA DE NOTIFICAÇÕES
+
+Criar notificações elegantes para:
+- Arquivo importado.
+- Download concluído.
+- Download falhou.
+- Duplicado detectado.
+- Espaço insuficiente.
+- Reprodução iniciada.
+- Arquivo não suportado.
+- Backup concluído.
+- Erro de armazenamento.
+- Permissão revogada.
+
+Permitir controlar notificações.
+
+Evitar notificações excessivas.
+
+---
+
+# PARTE 18 — CONFIGURAÇÕES COMPLETAS
+
+Organizar:
+- Geral.
+- Aparência.
+- Temas.
+- Reprodução.
+- Áudio.
+- Vídeo.
+- Biblioteca.
+- Arquivos.
+- Importação.
+- Downloads.
+- Armazenamento.
+- Backup.
+- Privacidade.
+- Acessibilidade.
+- Idiomas.
+- Atalhos.
+- Sobre.
+
+Adicionar busca nas configurações.
+
+Criar explicações claras.
+
+Persistir as preferências.
+
+---
+
+# PARTE 19 — INTERNACIONALIZAÇÃO
+
+Completar o sistema de idiomas.
+
+Aplicar traduções em todas as páginas.
+
+Oferecer:
+- Português do Brasil.
+- Inglês.
+- Outros idiomas futuramente.
+
+Não deixar textos misturados.
+
+Formatar datas, números, tamanhos e horários corretamente.
+
+---
+
+# PARTE 20 — PWA E INSTALAÇÃO
+
+Melhorar:
+- Manifest.
+- Ícones.
+- Instalação.
+- Service Worker.
+- Atualizações.
+- Cache.
+- Offline quando possível.
+- Share Target.
+- File Handling.
+- Recebimento de arquivos.
+
+Corrigir a integração de abertura de arquivos.
+
+Utilizar `launchQueue.setConsumer()` quando disponível.
+
+Não confundir a existência de `launchQueue` com suporte real: verificar se é um objeto e se o método necessário existe.
+
+---
+
+# PARTE 21 — ARQUITETURA NATIVA
+
+Avaliar a adoção de Capacitor para distribuir o mesmo produto como aplicativo Android e, futuramente, iOS.
+
+Manter o frontend React existente.
+
+Criar uma camada de abstração de arquivos com implementações específicas por plataforma.
+
+Exemplo conceitual:
+- WebFileProvider.
+- AndroidFileProvider.
+- IOSFileProvider.
+
+A interface deve chamar uma API única de importação.
+
+Cada implementação deve respeitar as capacidades reais do sistema operacional.
+
+Não adicionar Capacitor apenas como dependência decorativa. Criar projeto nativo funcional, plugins necessários, permissões, tratamento de ciclo de vida e testes em dispositivos reais.
+
+Se não for possível construir a versão nativa neste ambiente, preparar a arquitetura e documentar exatamente o que falta.
+
+---
+
+# PARTE 22 — PERFORMANCE
+
+Otimizar:
+- Carregamento.
+- Imagens.
+- Fontes.
+- Componentes.
+- CSS.
+- JavaScript.
+- Listas.
+- Biblioteca.
+- Pesquisa.
+- Canvas.
+- Player.
+- Arquivos grandes.
+- IndexedDB.
+- Memória.
+- Requisições.
+
+Implementar quando apropriado:
+- Lazy loading.
+- Code splitting.
+- Virtualização.
+- Cache.
+- Debounce.
+- Web Workers.
+- Processamento progressivo.
+- Otimização de miniaturas.
+- Limpeza de URLs temporárias.
+- Controle de renderizações.
+
+Evitar atualizações globais causadas por cada segundo do player.
+
+O aplicativo deve funcionar bem em celulares modestos.
+
+---
+
+# PARTE 23 — SEGURANÇA E PRIVACIDADE
+
+Revisar:
+- XSS.
+- Validação.
+- Sanitização.
+- URLs.
+- CORS.
+- Arquivos.
+- MIME.
+- Extensões.
+- Armazenamento.
+- Permissões.
+- Credenciais.
+- Dependências.
+- Logs.
+
+Não executar arquivos importados.
+
+Não abrir arquivos potencialmente perigosos automaticamente.
+
+Não enviar dados pessoais para serviços externos sem consentimento.
+
+Manter a biblioteca local por padrão.
+
+---
+
+# PARTE 24 — ACESSIBILIDADE
+
+Implementar:
+- Contraste adequado.
+- Navegação por teclado.
+- Foco visível.
+- Semântica.
+- Leitores de tela.
+- Rótulos.
+- Descrições.
+- Botões acessíveis.
+- Áreas de toque.
+- Movimento reduzido.
+- Mensagens claras.
+
+Os dois temas precisam manter boa legibilidade.
+
+---
+
+# PARTE 25 — ANIMAÇÕES E MICROINTERAÇÕES
+
+Criar animações refinadas para:
+- Troca de página.
+- Abertura de menus.
+- Modais.
+- Player.
+- Capas.
+- Cartões.
+- Seleção.
+- Importação.
+- Download.
+- Troca de tema.
+- Carregamento.
+
+Evitar animações exageradas.
+
+Não sacrificar bateria e desempenho.
+
+---
+
+# PARTE 26 — TESTES COMPLETOS
+
+Testar:
+- Desktop.
+- Notebook.
+- Tablet.
+- Android.
+- iPhone.
+- Diferentes navegadores.
+- Diferentes resoluções.
+- Temas.
+- Player.
+- Biblioteca.
+- Downloads.
+- Importação.
+- Documentos.
+- Imagens.
+- Vídeos.
+- Pastas.
+- Backup.
+- Restauração.
+- PWA.
+- Permissões.
+- Armazenamento.
+
+Testar tamanhos:
+320, 360, 375, 390, 414, 430, 480, 600, 768, 820, 1024, 1280, 1366, 1440, 1600 e 1920 pixels.
+
+Testar arquivos:
+- Pequenos.
+- Grandes.
+- Corrompidos.
+- Duplicados.
+- Sem extensão.
+- Com MIME desconhecido.
+- Com nome especial.
+- Com acentos.
+- Com caracteres especiais.
+
+Testar importações interrompidas e permissões revogadas.
+
+Corrigir os erros.
+
+---
+
+# PARTE 27 — ACABAMENTO FINAL
+
+Depois de implementar tudo, faça uma revisão exclusiva de qualidade visual.
+
+Procure:
+- Espaçamentos inconsistentes.
+- Ícones desalinhados.
+- Botões desproporcionais.
+- Textos cortados.
+- Cards irregulares.
+- Sombras excessivas.
+- Contraste ruim.
+- Bordas inadequadas.
+- Menus mal posicionados.
+- Animações lentas.
+- Imagens distorcidas.
+- Componentes sem identidade.
+
+Refine cada página até que toda a aplicação pareça um único produto premium.
+
+---
+
+# PARTE 28 — REGRAS ABSOLUTAS
+
+1. Não recriar o projeto do zero sem necessidade.
+2. Preservar funcionalidades existentes.
+3. Não apagar dados.
+4. Não remover integrações.
+5. Não simular recursos.
+6. Não criar botões sem ação.
+7. Não mostrar progresso falso.
+8. Não prometer acesso irrestrito ao armazenamento.
+9. Não solicitar permissões excessivas.
+10. Não apagar arquivos originais sem consentimento.
+11. Não enviar arquivos pessoais para servidores sem autorização.
+12. Não declarar compatibilidade inexistente.
+13. Não sacrificar desempenho por estética.
+14. Não deixar erros silenciosos.
+15. Não finalizar sem testes.
+16. Não esconder limitações técnicas.
+17. Fazer alterações em etapas.
+18. Manter o projeto executável.
+19. Documentar recursos dependentes de plataforma.
+20. Priorizar estabilidade e confiabilidade.
+
+---
+
+# PARTE 29 — ENTREGA FINAL
+
+Ao concluir, apresentar:
+
+1. Auditoria inicial.
+2. Problemas encontrados.
+3. Melhorias visuais.
+4. Melhorias Dark Romance.
+5. Melhorias Johan Liebert.
+6. Melhorias desktop.
+7. Melhorias mobile.
+8. Melhorias na biblioteca.
+9. Novo NEXUS FILE MANAGER.
+10. Integração Android.
+11. Integração iOS.
+12. Melhorias PWA.
+13. Player de áudio.
+14. Player de vídeo.
+15. Galeria de imagens.
+16. Central de documentos.
+17. Audio Lab.
+18. Download Center.
+19. Melhorias de armazenamento.
+20. Backup e restauração.
+21. Segurança.
+22. Desempenho.
+23. Acessibilidade.
+24. Arquivos modificados.
+25. Testes executados.
+26. Resultados.
+27. Recursos que não puderam ser implementados.
+28. Pendências técnicas.
+
+Diferenciar claramente o que foi implementado, o que foi testado e o que depende de permissões ou de um aplicativo nativo.
+
+# RESULTADO FINAL
+
+Quero que o NEXUS MEDIA deixe de ser apenas um player multimídia e se transforme em um verdadeiro centro pessoal de arquivos e entretenimento.
+
+Quero um aplicativo no qual o usuário possa:
+
+- Reunir suas músicas.
+- Reproduzir seus vídeos.
+- Visualizar suas imagens.
+- Organizar seus documentos.
+- Gerenciar seus downloads.
+- Importar arquivos do celular.
+- Classificar automaticamente seus arquivos.
+- Criar coleções.
+- Gerenciar pastas.
+- Organizar toda a biblioteca.
+- Utilizar ferramentas de áudio.
+- Personalizar completamente a aparência.
+- Encontrar rapidamente qualquer arquivo.
+
+Quero uma interface premium, dois temas inesquecíveis, desktop excelente, mobile excelente, integração real com os arquivos do dispositivo, armazenamento confiável, privacidade e desempenho.
+
+**NÃO PARE EM UMA SIMPLES ATUALIZAÇÃO VISUAL. TRANSFORME O NEXUS MEDIA EM UMA PLATAFORMA MULTIMÍDIA E GERENCIADOR PESSOAL DE ARQUIVOS COMPLETO, MODERNO E PROFISSIONAL. IMPLEMENTE, TESTE, CORRIJA E REFINe CADA PARTE DO PROJETO.**

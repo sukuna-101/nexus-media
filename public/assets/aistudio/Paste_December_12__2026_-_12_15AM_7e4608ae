@@ -1,0 +1,1154 @@
+# NEXUS MEDIA — TRANSFORMAÇÃO COMPLETA EM UMA PLATAFORMA MULTIMÍDIA PREMIUM
+
+## MISSÃO PRINCIPAL
+
+Quero transformar o NEXUS MEDIA em uma plataforma multimídia extremamente moderna, sofisticada, completa, rápida, intuitiva e profissional.
+
+Não quero apenas uma atualização de cores ou uma pequena melhoria na interface. Quero uma evolução profunda de todo o projeto, abrangendo frontend, backend, experiência do usuário, design, arquitetura, funcionalidades, responsividade, desempenho, segurança, acessibilidade e estabilidade.
+
+O objetivo é criar uma experiência que transmita qualidade de um software comercial premium, com uma identidade visual marcante e funcionalidades realmente úteis.
+
+**Você deve trabalhar diretamente no projeto existente. Analise o código, compreenda a arquitetura, identifique os problemas e implemente as melhorias. Não se limite a apresentar sugestões.**
+
+A prioridade é alcançar excelência em três aspectos:
+
+1. Aparência visual extremamente refinada.
+2. Funcionalidades completas, confiáveis e bem integradas.
+3. Desempenho excelente em computadores e dispositivos móveis.
+
+Não destrua funcionalidades existentes. Não substitua recursos reais por simulações. Não faça uma reescrita desnecessária da aplicação.
+
+---
+
+# PARTE 1 — AUDITORIA PROFUNDA DE TODO O SISTEMA
+
+Antes de implementar qualquer alteração, faça uma auditoria completa.
+
+### 1.1 Estrutura e arquitetura
+
+Analise:
+- Toda a estrutura de diretórios.
+- Todos os arquivos do frontend.
+- Todos os arquivos do backend.
+- Componentes reutilizáveis.
+- Páginas e rotas.
+- Sistemas de navegação.
+- Gerenciamento de estado.
+- Serviços e integrações.
+- APIs utilizadas.
+- Banco de dados, se existir.
+- Armazenamento local.
+- Bibliotecas e dependências.
+- Configurações de build.
+- Sistemas de autenticação, caso existam.
+- Tratamento de erros.
+- Arquivos de configuração.
+
+Identifique código duplicado, componentes mal estruturados, dependências desnecessárias, recursos incompletos, erros silenciosos e possíveis problemas de arquitetura.
+
+### 1.2 Auditoria visual
+
+Inspecione individualmente todas as páginas.
+
+Avalie:
+- Alinhamento.
+- Espaçamento.
+- Tipografia.
+- Contraste.
+- Cores.
+- Proporções.
+- Hierarquia visual.
+- Consistência entre componentes.
+- Qualidade dos ícones.
+- Qualidade das imagens.
+- Aparência dos menus.
+- Aparência dos modais.
+- Experiência de navegação.
+- Comportamento durante a rolagem.
+
+Identifique elementos que parecem improvisados, antigos, desproporcionais ou visualmente desconectados.
+
+### 1.3 Auditoria funcional
+
+Teste cada botão, link, formulário, controle, menu e interação.
+
+Verifique:
+- Se as ações realmente funcionam.
+- Se os dados são atualizados corretamente.
+- Se as mensagens de erro são apresentadas.
+- Se as operações podem ser canceladas.
+- Se há carregamentos infinitos.
+- Se existem falhas de navegação.
+- Se os estados visuais correspondem aos estados reais do sistema.
+
+Não considere uma funcionalidade concluída apenas porque existe um botão para ela.
+
+### 1.4 Auditoria de compatibilidade
+
+Avalie a aplicação em:
+- Chrome.
+- Firefox.
+- Edge.
+- Navegadores móveis.
+- Diferentes resoluções.
+- Diferentes proporções de tela.
+- Orientação vertical e horizontal.
+
+Não invente problemas: registre os problemas encontrados e implemente correções verificáveis.
+
+---
+
+# PARTE 2 — REFORMULAÇÃO COMPLETA DA IDENTIDADE VISUAL
+
+Quero uma identidade visual muito mais sofisticada, memorável e consistente.
+
+A interface deve transmitir:
+
+- Exclusividade.
+- Tecnologia.
+- Elegância.
+- Modernidade.
+- Organização.
+- Personalidade.
+- Qualidade premium.
+- Conforto visual.
+- Confiança.
+
+Evite uma aparência genérica de template pronto.
+
+## 2.1 Sistema de design
+
+Crie um Design System completo.
+
+Padronize:
+- Paleta de cores.
+- Cores primárias e secundárias.
+- Cores de destaque.
+- Cores de sucesso.
+- Cores de alerta.
+- Cores de erro.
+- Fundos.
+- Superfícies.
+- Bordas.
+- Sombras.
+- Raios dos cantos.
+- Tipografia.
+- Escala de espaçamento.
+- Tamanhos de ícones.
+- Alturas dos controles.
+- Estados de interação.
+- Animações.
+- Transições.
+
+Utilize variáveis CSS ou o mecanismo de temas já existente.
+
+Todos os componentes devem compartilhar a mesma linguagem visual.
+
+Não utilize valores aleatórios de cores e espaçamento em cada página.
+
+## 2.2 Tipografia
+
+Melhore a tipografia de toda a plataforma.
+
+Utilize fontes adequadas à identidade de cada tema.
+
+Estabeleça uma hierarquia clara:
+- Títulos principais.
+- Títulos de seção.
+- Subtítulos.
+- Textos comuns.
+- Informações secundárias.
+- Legendas.
+- Botões.
+- Indicadores.
+
+Ajuste:
+- Peso.
+- Tamanho.
+- Altura de linha.
+- Espaçamento entre letras.
+- Comprimento das linhas.
+- Contraste.
+
+Evite textos pequenos demais e fontes decorativas em áreas que exigem leitura frequente.
+
+## 2.3 Tema Dark Romance
+
+Aprimore profundamente a estética Dark Romance.
+
+Características:
+- Preto profundo.
+- Grafite.
+- Vermelho vinho.
+- Bordô.
+- Vermelho escuro.
+- Detalhes metálicos discretos.
+- Elementos decorativos inspirados em rosas.
+- Texturas elegantes e muito sutis.
+- Contrastes refinados.
+- Atmosfera cinematográfica.
+
+A interface deve ser sofisticada, não exageradamente gótica.
+
+Crie:
+- Fundos com profundidade.
+- Cartões com acabamento refinado.
+- Bordas discretas.
+- Botões com personalidade.
+- Estados ativos em vermelho escuro.
+- Destaques visuais consistentes.
+- Efeitos de iluminação suaves.
+- Animações delicadas.
+
+As rosas e elementos ornamentais devem ser utilizados com moderação, sem prejudicar a leitura ou o desempenho.
+
+## 2.4 Tema Johan Liebert
+
+Aprimore a estética inspirada em Johan Liebert.
+
+Características:
+- Marfim.
+- Bege.
+- Branco quente.
+- Preto.
+- Cinza sofisticado.
+- Dourado discreto.
+- Tipografia editorial.
+- Elegância clássica.
+- Minimalismo refinado.
+
+Crie uma aparência de revista editorial premium, com espaços bem distribuídos, contrastes elegantes e componentes visualmente leves.
+
+Não deixe a interface excessivamente vazia ou sem personalidade.
+
+## 2.5 Troca de temas
+
+A troca de tema deve:
+- Ser instantânea.
+- Ser suave.
+- Manter a página atual.
+- Preservar dados e estados.
+- Atualizar todos os componentes.
+- Ser persistida corretamente.
+- Funcionar em desktop e mobile.
+
+Nenhuma página pode ficar com cores de um tema e componentes de outro.
+
+---
+
+# PARTE 3 — REDESIGN COMPLETO PARA DESKTOP
+
+Quero uma experiência desktop extremamente bem organizada, moderna e profissional.
+
+## 3.1 Estrutura geral
+
+Reorganize toda a distribuição da interface.
+
+Melhore:
+- Largura dos conteúdos.
+- Espaçamento horizontal.
+- Espaçamento vertical.
+- Alinhamento dos elementos.
+- Distribuição das seções.
+- Proporções dos painéis.
+- Aproveitamento do espaço.
+- Separação entre áreas funcionais.
+
+Evite:
+- Conteúdos excessivamente comprimidos.
+- Painéis gigantes sem necessidade.
+- Elementos desalinhados.
+- Áreas vazias sem função.
+- Textos muito próximos.
+- Informações repetidas.
+
+## 3.2 Sidebar
+
+Transforme a sidebar em um componente premium.
+
+Implemente:
+- Ícones consistentes.
+- Indicadores de seção ativa.
+- Animações discretas.
+- Agrupamento por categorias.
+- Separadores visuais.
+- Tooltips.
+- Estado expandido.
+- Estado recolhido.
+- Transições suaves.
+- Melhor espaçamento.
+- Organização clara.
+
+Se a estrutura permitir, adicione uma opção de recolher a sidebar e persistir essa preferência.
+
+## 3.3 Cabeçalho
+
+Redesenhe o cabeçalho.
+
+Inclua e organize, conforme os recursos existentes:
+- Logotipo.
+- Nome da plataforma.
+- Pesquisa.
+- Acesso ao perfil.
+- Notificações.
+- Configurações.
+- Troca de tema.
+- Ações rápidas.
+
+Evite poluição visual.
+
+Melhore o comportamento do cabeçalho durante a rolagem e garanta que ele não ocupe espaço excessivo.
+
+## 3.4 Painéis
+
+Crie painéis com:
+- Bordas refinadas.
+- Sombras controladas.
+- Fundos coerentes.
+- Hierarquia tipográfica.
+- Espaçamento uniforme.
+- Estados interativos.
+- Informações bem agrupadas.
+
+Utilize diferentes níveis de superfície para separar visualmente as áreas.
+
+## 3.5 Grid de conteúdo
+
+Aprimore a grade de mídias.
+
+- Ajuste o número de colunas conforme o espaço.
+- Melhore o espaçamento entre cartões.
+- Utilize proporções adequadas para capas.
+- Evite distorções.
+- Melhore a exibição de títulos.
+- Crie limites de texto.
+- Organize metadados.
+- Melhore o hover.
+- Crie estados selecionados.
+- Adicione opções de visualização em lista e grade, se fizer sentido.
+
+## 3.6 Aproveitamento de telas grandes
+
+Em monitores grandes:
+- Evite conteúdos excessivamente esticados.
+- Utilize larguras máximas adequadas.
+- Organize painéis em colunas quando necessário.
+- Preserve uma hierarquia visual clara.
+- Não aumente exageradamente fontes e botões.
+
+Em notebooks:
+- Evite menus ocupando espaço excessivo.
+- Adapte painéis.
+- Reduza elementos secundários quando necessário.
+- Preserve os controles principais.
+
+---
+
+# PARTE 4 — REDESIGN COMPLETO PARA MOBILE
+
+A versão mobile precisa ser projetada como uma experiência própria.
+
+Não basta reduzir o tamanho da versão desktop.
+
+## 4.1 Layout mobile
+
+Reestruture:
+- Cabeçalho.
+- Navegação.
+- Menus.
+- Cartões.
+- Grades.
+- Painéis.
+- Modais.
+- Formulários.
+- Player.
+- Configurações.
+- Áreas de conteúdo.
+
+Tudo deve ser confortável de utilizar com uma mão sempre que possível.
+
+## 4.2 Navegação inferior
+
+Avalie a implementação de uma barra inferior de navegação.
+
+Ela deve apresentar somente as principais áreas da plataforma.
+
+Características:
+- Ícones claros.
+- Textos curtos.
+- Estado ativo.
+- Áreas de toque confortáveis.
+- Fundo consistente com o tema.
+- Respeito à área segura inferior.
+- Animações discretas.
+
+Não coloque todas as opções na navegação inferior. Utilize um menu secundário para opções adicionais.
+
+## 4.3 Menus mobile
+
+Crie menus adaptados ao toque.
+
+Melhore:
+- Abertura.
+- Fechamento.
+- Rolagem interna.
+- Organização das categorias.
+- Botão de voltar.
+- Área de toque.
+- Sobreposição com outras telas.
+- Comportamento ao navegar.
+
+Evite menus que cubram informações importantes sem necessidade.
+
+## 4.4 Responsividade avançada
+
+Teste as seguintes larguras:
+
+320, 360, 375, 390, 414, 430, 480, 600, 768, 820, 1024, 1280, 1366, 1440, 1600 e 1920 pixels.
+
+Corrija:
+- Overflow horizontal.
+- Elementos cortados.
+- Textos quebrados.
+- Botões fora da tela.
+- Modais grandes demais.
+- Imagens deformadas.
+- Grades desproporcionais.
+- Campos de formulário pequenos.
+- Menus inacessíveis.
+
+## 4.5 Experiência de toque
+
+Implemente:
+- Feedback ao tocar.
+- Botões com dimensões adequadas.
+- Espaçamento entre ações.
+- Estados pressionados.
+- Menus fáceis de abrir e fechar.
+- Seletores acessíveis.
+- Controles de mídia adequados ao toque.
+
+Não dependa de hover para revelar ações importantes.
+
+## 4.6 Orientação e áreas seguras
+
+Adapte a interface à orientação vertical e horizontal.
+
+Respeite:
+- Notch.
+- Barra de status.
+- Barra de navegação.
+- Safe areas.
+- Teclado virtual.
+
+Evite que o teclado cubra os campos ativos.
+
+---
+
+# PARTE 5 — PÁGINA INICIAL E DASHBOARD
+
+Transforme a página inicial em uma área de controle útil e visualmente impressionante.
+
+Melhore:
+
+### Organização
+- Saudação contextual, se já houver dados apropriados.
+- Resumo das atividades.
+- Acesso rápido.
+- Seções organizadas.
+- Conteúdo recente.
+- Favoritos.
+- Atalhos.
+
+### Informações
+- Arquivos recentes.
+- Atividades recentes.
+- Histórico de reprodução.
+- Downloads em andamento.
+- Estado de operações.
+- Estatísticas reais.
+
+### Personalização
+- Permitir reorganizar seções quando viável.
+- Permitir ocultar áreas secundárias.
+- Preservar preferências.
+- Apresentar informações relevantes.
+
+Não invente estatísticas ou atividades.
+
+### Estados vazios
+
+Crie ilustrações ou mensagens elegantes para:
+- Biblioteca vazia.
+- Nenhum favorito.
+- Nenhum histórico.
+- Nenhum download.
+- Nenhum resultado.
+
+Cada estado deve explicar o que está acontecendo e apresentar uma ação útil.
+
+---
+
+# PARTE 6 — CENTRAL DE MÍDIA E BIBLIOTECA
+
+Transforme a central de mídia em um dos principais recursos da plataforma.
+
+## 6.1 Organização
+
+Implemente ou aprimore:
+- Categorias.
+- Pastas.
+- Coleções.
+- Favoritos.
+- Recentes.
+- Histórico.
+- Ordenação.
+- Filtros.
+- Visualização em grade.
+- Visualização em lista.
+
+Preserve a estrutura de dados existente.
+
+## 6.2 Cartões de mídia
+
+Cada cartão deve ter:
+- Capa.
+- Título.
+- Tipo de arquivo.
+- Informações relevantes.
+- Estado de seleção.
+- Menu de ações.
+- Feedback de interação.
+
+Evite mostrar informações desnecessárias.
+
+## 6.3 Seleção múltipla
+
+Se compatível com o sistema, implemente:
+- Selecionar arquivos.
+- Desmarcar.
+- Selecionar todos.
+- Ações em lote.
+- Cancelar seleção.
+
+As ações precisam ser executadas de verdade.
+
+## 6.4 Metadados
+
+Apresente informações disponíveis, como:
+- Nome.
+- Formato.
+- Tamanho.
+- Duração.
+- Resolução.
+- Data.
+- Localização ou origem do arquivo, quando apropriado.
+
+Não invente metadados que não foram obtidos.
+
+## 6.5 Visualização e prévia
+
+Melhore a visualização de imagens, vídeos e outros formatos suportados.
+
+- Miniaturas.
+- Prévia.
+- Carregamento progressivo.
+- Zoom para imagens, quando aplicável.
+- Informações do arquivo.
+- Mensagens de incompatibilidade.
+
+---
+
+# PARTE 7 — PLAYER MULTIMÍDIA AVANÇADO
+
+Quero um player visualmente sofisticado e funcionalmente confiável.
+
+## 7.1 Interface do player
+
+Redesenhe:
+- Área de reprodução.
+- Controles.
+- Barra de progresso.
+- Volume.
+- Tempo atual.
+- Duração.
+- Tela cheia.
+- Informações da mídia.
+- Indicadores de carregamento.
+- Mensagens de erro.
+
+## 7.2 Controles
+
+Implemente ou aprimore, conforme o formato e o mecanismo suportado:
+- Play e pause.
+- Avançar e retroceder.
+- Volume.
+- Mudo.
+- Tela cheia.
+- Progresso.
+- Velocidade de reprodução.
+- Legendas.
+- Seleção de faixa de áudio.
+- Navegação entre mídias.
+- Repetição.
+- Modo de reprodução contínua.
+
+Não apresente controles que não tenham suporte real.
+
+## 7.3 Experiência desktop
+
+- Atalhos de teclado.
+- Controles discretos.
+- Exibição adequada em tela cheia.
+- Melhor distribuição dos elementos.
+- Suporte a diferentes proporções.
+- Controles que desaparecem de forma inteligente quando apropriado.
+
+## 7.4 Experiência mobile
+
+- Botões maiores.
+- Controles simplificados.
+- Orientação horizontal.
+- Barra de progresso confortável.
+- Volume acessível.
+- Melhor utilização do espaço.
+- Compatibilidade com controles nativos do navegador quando possível.
+
+## 7.5 Continuidade
+
+Se houver suporte, implementar:
+- Retomar de onde parou.
+- Histórico de reprodução.
+- Última posição.
+- Preferências de reprodução.
+- Próximo arquivo.
+- Fila de reprodução.
+
+Os dados devem ser salvos corretamente e respeitar a privacidade do usuário.
+
+---
+
+# PARTE 8 — CENTRAL DE DOWNLOADS PROFISSIONAL
+
+Redesenhe a experiência de gerenciamento de downloads.
+
+## 8.1 Interface
+
+Crie:
+- Lista organizada.
+- Cartões compactos.
+- Barra de progresso.
+- Tamanho do arquivo.
+- Velocidade, quando disponível.
+- Tempo estimado, quando calculável.
+- Estado atual.
+- Ações disponíveis.
+
+## 8.2 Gerenciamento
+
+Quando suportado:
+- Iniciar.
+- Pausar.
+- Retomar.
+- Cancelar.
+- Tentar novamente.
+- Abrir arquivo.
+- Remover do histórico.
+- Ver detalhes.
+
+## 8.3 Estados
+
+Diferencie claramente:
+- Aguardando.
+- Preparando.
+- Em andamento.
+- Pausado.
+- Concluído.
+- Falhou.
+- Cancelado.
+
+## 8.4 Confiabilidade
+
+- Não simular progresso.
+- Não duplicar downloads.
+- Tratar falhas de rede.
+- Tratar arquivos incompletos.
+- Evitar perda de estado.
+- Mostrar mensagens úteis.
+- Atualizar os dados corretamente.
+
+## 8.5 Mobile
+
+Crie cartões de download compactos e controles fáceis de alcançar.
+
+---
+
+# PARTE 9 — SISTEMA DE PESQUISA INTELIGENTE
+
+Aprimore a busca em toda a aplicação.
+
+## 9.1 Experiência de pesquisa
+
+- Campo de pesquisa moderno.
+- Feedback instantâneo.
+- Histórico de pesquisas, se útil.
+- Limpeza rápida.
+- Resultados organizados.
+- Navegação por teclado.
+- Indicadores de carregamento.
+
+## 9.2 Filtros
+
+Utilize filtros conforme os dados disponíveis:
+- Tipo de mídia.
+- Categoria.
+- Data.
+- Tamanho.
+- Nome.
+- Duração.
+- Formato.
+
+## 9.3 Ordenação
+
+Ofereça ordenação por:
+- Nome.
+- Data.
+- Tamanho.
+- Tipo.
+- Ordem crescente.
+- Ordem decrescente.
+
+## 9.4 Desempenho
+
+- Debounce.
+- Paginação.
+- Cancelamento de requisições antigas.
+- Cache adequado.
+- Evitar pesquisas duplicadas.
+
+## 9.5 Resultados
+
+Crie estados claros para:
+- Nenhum resultado.
+- Pesquisa inválida.
+- Erro.
+- Carregamento.
+- Resultado parcial.
+
+---
+
+# PARTE 10 — SISTEMA DE FAVORITOS E COLEÇÕES
+
+Se a arquitetura permitir, implemente um sistema melhor de organização pessoal.
+
+- Favoritar mídias.
+- Remover favoritos.
+- Criar coleções.
+- Renomear coleções.
+- Organizar conteúdos.
+- Pesquisar dentro de coleções.
+- Visualizar quantidade de itens.
+- Preservar alterações.
+
+A experiência deve ser simples, elegante e consistente.
+
+---
+
+# PARTE 11 — NOTIFICAÇÕES E FEEDBACK
+
+Melhore todo o sistema de mensagens.
+
+Crie notificações para:
+- Operações concluídas.
+- Erros.
+- Downloads.
+- Alterações de configurações.
+- Falhas de reprodução.
+- Ações importantes.
+
+Utilize:
+- Toasts discretos.
+- Indicadores de carregamento.
+- Confirmações quando necessárias.
+- Mensagens objetivas.
+- Ícones coerentes.
+- Estados de sucesso e erro.
+
+Não interrompa o usuário com alertas desnecessários.
+
+Ações destrutivas devem ter confirmação apropriada.
+
+---
+
+# PARTE 12 — MODAIS, POPOVERS E MENUS DE CONTEXTO
+
+Redesenhe todos os componentes flutuantes.
+
+Melhore:
+- Dimensões.
+- Espaçamento.
+- Hierarquia.
+- Botões.
+- Fechamento.
+- Animações.
+- Posicionamento.
+- Comportamento em telas pequenas.
+
+Garanta:
+- Fechamento pelo botão apropriado.
+- Fechamento por Escape quando aplicável.
+- Foco adequado.
+- Acessibilidade.
+- Rolagem interna quando necessária.
+- Nenhum conteúdo cortado.
+
+No mobile, adapte modais grandes para painéis ou folhas inferiores quando fizer sentido.
+
+---
+
+# PARTE 13 — CONFIGURAÇÕES E PERSONALIZAÇÃO
+
+Reorganize a página de configurações em categorias.
+
+Exemplos:
+- Aparência.
+- Temas.
+- Reprodução.
+- Biblioteca.
+- Downloads.
+- Privacidade.
+- Acessibilidade.
+- Preferências gerais.
+
+Melhore a apresentação dos controles.
+
+Permita que o usuário compreenda o efeito de cada configuração.
+
+Persista preferências corretamente.
+
+Não exponha configurações sem implementação real.
+
+---
+
+# PARTE 14 — PERFORMANCE EXTREMA
+
+Quero uma plataforma rápida e eficiente.
+
+## 14.1 Frontend
+
+Analise:
+- Renderizações desnecessárias.
+- Componentes pesados.
+- Dependências.
+- Tamanho do bundle.
+- Scripts.
+- CSS.
+- Imagens.
+- Fontes.
+- Requisições.
+
+Otimize:
+- Code splitting.
+- Lazy loading.
+- Carregamento sob demanda.
+- Memoização quando realmente útil.
+- Renderização de listas.
+- Cache.
+- Debounce.
+- Redução de código duplicado.
+
+## 14.2 Imagens
+
+- Utilize formatos modernos quando compatíveis.
+- Redimensione imagens.
+- Evite carregar imagens gigantes em miniaturas.
+- Utilize lazy loading.
+- Defina dimensões para evitar mudanças de layout.
+- Utilize placeholders.
+- Evite imagens quebradas.
+
+## 14.3 Listas grandes
+
+Implemente paginação ou virtualização quando necessário.
+
+Não renderize milhares de elementos simultaneamente se isso prejudicar a experiência.
+
+## 14.4 Rede
+
+- Reduza requisições duplicadas.
+- Evite chamadas desnecessárias.
+- Utilize cache adequado.
+- Trate falhas.
+- Utilize cancelamento de requisições.
+- Evite bloquear a interface enquanto uma operação não essencial acontece.
+
+## 14.5 Métricas
+
+Avalie:
+- LCP.
+- CLS.
+- INP.
+- FCP.
+- TTFB.
+
+Utilize Lighthouse ou ferramentas equivalentes, quando disponíveis.
+
+Busque melhorar as métricas sem comprometer funcionalidades.
+
+---
+
+# PARTE 15 — SEGURANÇA E PRIVACIDADE
+
+Realize uma auditoria de segurança.
+
+Verifique:
+- Validação de entradas.
+- Sanitização de conteúdo.
+- Proteção contra XSS.
+- Proteção contra CSRF quando aplicável.
+- Configuração de CORS.
+- Autenticação.
+- Autorização.
+- Gerenciamento de sessão.
+- Armazenamento de credenciais.
+- Exposição de variáveis sensíveis.
+- Dependências vulneráveis.
+- Upload de arquivos.
+- Permissões.
+- Logs.
+
+Não exponha segredos no frontend.
+
+Não registre informações sensíveis desnecessariamente.
+
+Preserve as proteções já existentes.
+
+---
+
+# PARTE 16 — ACESSIBILIDADE COMPLETA
+
+Melhore:
+- Contraste.
+- Navegação por teclado.
+- Foco visível.
+- Rótulos.
+- Textos alternativos.
+- Semântica HTML.
+- Leitores de tela.
+- Mensagens de erro.
+- Estados de formulário.
+- Tamanho de alvos de toque.
+
+Respeite preferências de movimento reduzido.
+
+Garanta que os dois temas tenham contraste suficiente.
+
+---
+
+# PARTE 17 — PWA E RECURSOS AVANÇADOS
+
+Avalie a possibilidade de transformar o NEXUS MEDIA em um PWA.
+
+Se for tecnicamente adequado, implemente:
+- Manifest.
+- Ícones.
+- Instalação.
+- Splash screen quando suportada.
+- Service Worker.
+- Cache.
+- Atualização controlada.
+- Tratamento de conexão indisponível.
+
+Não armazene indiscriminadamente dados privados em cache.
+
+Não prometa recursos offline que não tenham sido implementados e testados.
+
+---
+
+# PARTE 18 — MICROINTERAÇÕES E ANIMAÇÕES PREMIUM
+
+Crie uma linguagem de animação consistente.
+
+Melhore:
+- Hover.
+- Pressionamento.
+- Seleção.
+- Carregamento.
+- Troca de página.
+- Abertura de modal.
+- Expansão de menus.
+- Troca de tema.
+- Feedback de operações.
+
+Use transições suaves, rápidas e discretas.
+
+Evite:
+- Efeitos exagerados.
+- Animações permanentes.
+- Brilhos excessivos.
+- Parallax pesado.
+- Movimento que prejudique a leitura.
+- Efeitos que consumam recursos sem necessidade.
+
+---
+
+# PARTE 19 — ARQUITETURA E QUALIDADE DO CÓDIGO
+
+Organize a aplicação para facilitar manutenção e evolução.
+
+- Padronize componentes.
+- Separe responsabilidades.
+- Evite componentes gigantes.
+- Centralize estilos e tokens.
+- Melhore tratamento de erros.
+- Organize serviços.
+- Preserve contratos de API.
+- Elimine duplicações.
+- Remova dependências não utilizadas após verificar seu impacto.
+- Evite alterações arquiteturais desnecessárias.
+
+Não transforme um projeto funcional em uma estrutura experimental.
+
+---
+
+# PARTE 20 — TESTES EXTREMAMENTE COMPLETOS
+
+Após implementar as melhorias, faça uma bateria de testes.
+
+## 20.1 Testes funcionais
+
+Teste:
+- Todas as páginas.
+- Todos os menus.
+- Todos os botões.
+- Todos os formulários.
+- Todas as rotas.
+- Pesquisa.
+- Filtros.
+- Player.
+- Downloads.
+- Favoritos.
+- Coleções.
+- Configurações.
+- Troca de tema.
+
+## 20.2 Testes visuais
+
+Compare as páginas antes e depois.
+
+Verifique:
+- Alinhamento.
+- Consistência.
+- Contraste.
+- Responsividade.
+- Sobreposições.
+- Elementos cortados.
+- Estados vazios.
+- Estados de carregamento.
+
+## 20.3 Testes mobile
+
+Teste:
+- Toque.
+- Rolagem.
+- Teclado virtual.
+- Modais.
+- Menu.
+- Navegação inferior.
+- Player.
+- Formulários.
+- Orientação da tela.
+
+## 20.4 Testes de regressão
+
+Garanta que:
+- Nenhuma funcionalidade anterior desapareceu.
+- Nenhum botão deixou de funcionar.
+- Nenhuma rota foi quebrada.
+- Nenhuma integração foi removida.
+- Os dados continuam preservados.
+- Os dois temas funcionam em todas as páginas.
+
+Corrija os problemas encontrados antes de considerar o projeto concluído.
+
+---
+
+# PARTE 21 — ACABAMENTO VISUAL E REVISÃO FINAL
+
+Depois de concluir a implementação, faça uma segunda passagem dedicada exclusivamente ao acabamento.
+
+Procure:
+- Pequenas diferenças de espaçamento.
+- Ícones desalinhados.
+- Textos com tamanhos inconsistentes.
+- Botões desproporcionais.
+- Bordas muito fortes.
+- Sombras excessivas.
+- Cores fora do sistema de design.
+- Animações lentas.
+- Menus mal posicionados.
+- Cartões com alturas irregulares.
+- Componentes visualmente ultrapassados.
+
+Refine até que toda a plataforma pareça pertencer ao mesmo produto.
+
+Não pare quando estiver apenas funcional. Também precisa estar visualmente polida.
+
+---
+
+# PARTE 22 — RELATÓRIO E ENTREGA
+
+Ao terminar, apresente um relatório organizado:
+
+1. Diagnóstico inicial.
+2. Problemas encontrados.
+3. Melhorias de design.
+4. Melhorias no tema Dark Romance.
+5. Melhorias no tema Johan Liebert.
+6. Melhorias desktop.
+7. Melhorias mobile.
+8. Melhorias na biblioteca.
+9. Melhorias no player.
+10. Melhorias nos downloads.
+11. Melhorias de pesquisa.
+12. Melhorias de navegação.
+13. Melhorias de desempenho.
+14. Melhorias de segurança.
+15. Melhorias de acessibilidade.
+16. Arquivos alterados.
+17. Testes executados.
+18. Resultados dos testes.
+19. Problemas pendentes.
+20. Próximas melhorias recomendadas.
+
+Diferencie claramente:
+- Implementado.
+- Testado e aprovado.
+- Implementado, mas não testado.
+- Não implementado.
+- Bloqueado por limitações técnicas.
+
+Não declare sucesso sem comprovação.
+
+---
+
+# REGRAS ABSOLUTAS
+
+- Trabalhe no projeto real.
+- Preserve as funcionalidades existentes.
+- Não crie recursos falsos.
+- Não utilize dados fictícios como se fossem reais.
+- Não deixe botões sem ação.
+- Não esconda erros.
+- Não ignore a versão mobile.
+- Não ignore a versão desktop.
+- Não prejudique desempenho por causa de efeitos visuais.
+- Não faça mudanças destrutivas sem necessidade.
+- Não altere integrações sem entender suas dependências.
+- Não remova recursos que já funcionam.
+- Não finalize sem testar.
+- Não se limite a um relatório de recomendações.
+
+Se alguma melhoria não puder ser implementada por limitações do projeto, explique o motivo e apresente a alternativa tecnicamente viável.
+
+**OBJETIVO FINAL: transformar o NEXUS MEDIA em uma plataforma multimídia premium, completa, extremamente bonita, responsiva, rápida, estável e intuitiva. Quero uma experiência de alto nível tanto em computadores quanto em celulares, com identidade visual própria, funcionalidades confiáveis e acabamento profissional em cada detalhe.**

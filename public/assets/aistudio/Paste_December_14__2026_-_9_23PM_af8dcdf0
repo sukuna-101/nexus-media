@@ -1,0 +1,1063 @@
+# NEXUS MEDIA — ULTIMATE MASTER UPDATE
+## ATUALIZAÇÃO DEFINITIVA, RECONSTRUÇÃO FUNCIONAL E EVOLUÇÃO PARA UM PRODUTO MULTIMÍDIA PROFISSIONAL
+
+Você é uma equipe sênior de desenvolvimento de software, composta por engenheiros de software, especialistas em arquitetura, desenvolvimento Android e iOS, React, TypeScript, áudio digital, processamento multimídia, inteligência artificial, UX/UI, segurança e otimização.
+
+Sua missão é realizar uma atualização profunda e profissional do projeto NEXUS MEDIA.
+
+Não quero apenas uma reformulação visual. Quero que você analise, corrija, aperfeiçoe e expanda o aplicativo para transformá-lo em uma plataforma multimídia completa, moderna, inteligente, estável e preparada para distribuição pública.
+
+O projeto já possui funcionalidades e estruturas implementadas. Portanto, NÃO comece reconstruindo tudo sem necessidade.
+
+Primeiro compreenda a arquitetura existente, identifique o que funciona, o que está incompleto, o que está quebrado e o que precisa ser substituído.
+
+Preserve as funcionalidades que já funcionam e evolua a estrutura sem destruir dados dos usuários.
+
+---
+
+# 1. REGRAS FUNDAMENTAIS
+
+1. Não entregar funcionalidades fictícias.
+2. Não criar botões que não executem ações reais.
+3. Não apresentar funcionalidades planejadas como implementadas.
+4. Não substituir funcionalidades existentes por versões simplificadas.
+5. Não remover recursos sem justificativa técnica.
+6. Não apagar bibliotecas, playlists, configurações ou dados de usuários durante atualizações.
+7. Não modificar os papéis de parede desktop já aprovados.
+8. Não quebrar a responsividade entre PC, tablet e celular.
+9. Não deixar erros silenciosos.
+10. Não declarar testes aprovados sem executá-los.
+11. Não substituir uma implementação real por uma demonstração visual.
+12. Não criar integrações falsas com serviços externos.
+13. Não comprometer a segurança para facilitar funcionalidades.
+14. Não deixar tarefas importantes incompletas sem documentar.
+
+Antes de modificar qualquer arquivo, faça um diagnóstico completo da estrutura existente.
+
+---
+
+# 2. CORREÇÃO DEFINITIVA DA IMPORTAÇÃO E VARREDURA DO DISPOSITIVO
+
+ESTA É UMA DAS FUNCIONALIDADES MAIS IMPORTANTES DE TODA A ATUALIZAÇÃO.
+
+Atualmente, o usuário precisa escolher pastas e, em determinadas situações, adicionar músicas individualmente. Isso é uma experiência ruim.
+
+Quero transformar o NEXUS MEDIA em um aplicativo capaz de descobrir automaticamente os arquivos multimídia disponíveis no dispositivo.
+
+## 2.1 Varredura geral
+
+O aplicativo deverá procurar arquivos em todos os locais de armazenamento que o sistema operacional permitir acessar.
+
+Não limitar a descoberta a uma única pasta escolhida manualmente.
+
+Procurar:
+
+- Músicas e arquivos de áudio.
+- Vídeos.
+- Imagens e fotografias.
+- Documentos.
+- Arquivos multimídia em diretórios compartilhados.
+- Armazenamento interno.
+- Cartões SD e unidades externas quando disponíveis.
+
+A intenção é que o usuário instale o aplicativo, conceda as permissões necessárias e encontre automaticamente seus arquivos nas bibliotecas correspondentes.
+
+## 2.2 Android — integração nativa verdadeira
+
+Implementar integração nativa utilizando:
+
+- MediaStore para descoberta de áudio, vídeo e imagens.
+- Storage Access Framework para arquivos e diretórios adicionais.
+- ContentResolver para consultar os arquivos autorizados.
+- Persistência das permissões concedidas quando suportada.
+- Suporte a armazenamento interno e cartões SD.
+- Atualização incremental do índice.
+- Observação de alterações quando disponível.
+
+Avaliar MANAGE_EXTERNAL_STORAGE somente se houver necessidade técnica real, respeitando as políticas de distribuição e as restrições do Android.
+
+Não acessar diretórios privados de outros aplicativos nem prometer acesso irrestrito onde o Android não permite.
+
+IMPORTANTE: se o projeto atualmente for uma PWA, implementar uma arquitetura nativa compatível, utilizando uma solução como Capacitor ou outra tecnologia adequada. Não fingir que o navegador consegue acessar todo o armazenamento do Android.
+
+## 2.3 iOS
+
+Respeitar o modelo de permissões da Apple.
+
+Implementar:
+
+- Document Picker.
+- File Provider.
+- Acesso aos arquivos disponibilizados ao aplicativo.
+- Indexação dos documentos e mídias autorizados.
+- Persistência de acesso quando permitido.
+
+Não prometer uma varredura irrestrita do armazenamento interno do iPhone.
+
+## 2.4 PC e PWA
+
+No desktop, utilizar as APIs disponíveis para seleção e acesso autorizado a arquivos e pastas.
+
+Implementar suporte à File System Access API quando disponível, mantendo alternativas compatíveis com navegadores que não ofereçam essa funcionalidade.
+
+Explicar claramente as limitações de permissões, acesso em segundo plano e persistência.
+
+## 2.5 Sincronização automática
+
+Depois da configuração inicial:
+
+- Encontrar novos arquivos nos locais autorizados.
+- Detectar alterações.
+- Atualizar metadados.
+- Identificar arquivos removidos.
+- Evitar duplicações.
+- Atualizar as bibliotecas automaticamente quando possível.
+- Retomar verificações quando o aplicativo voltar ao primeiro plano.
+- Executar novas varreduras sem bloquear a interface.
+
+Não depender de uma varredura manual completa a cada abertura.
+
+Criar também a opção "Verificar todo o dispositivo".
+
+## 2.6 Classificação
+
+Separar automaticamente os arquivos em:
+
+- Música.
+- Vídeo.
+- Imagens.
+- Documentos.
+- Outros arquivos reconhecidos.
+
+Cada categoria terá sua própria biblioteca, filtros, pesquisa e organização.
+
+---
+
+# 3. IMPORTAÇÃO EM MASSA E DESEMPENHO
+
+Corrigir definitivamente o problema em que uma pasta contendo centenas de músicas não é importada corretamente.
+
+Foi relatado um caso com aproximadamente 500 músicas, no qual o usuário precisou adicionar arquivos individualmente.
+
+Isso não pode continuar acontecendo.
+
+Implementar:
+
+- Importação em lotes.
+- Processamento concorrente controlado.
+- Filas de tarefas.
+- Workers para processamento pesado quando apropriado.
+- Atualizações de estado agrupadas.
+- Cálculo de hashes sem bloquear a interface.
+- Extração de metadados otimizada.
+- Persistência incremental.
+- Recuperação de importações interrompidas.
+- Detecção confiável de duplicados.
+- Relatórios de falhas.
+
+Não carregar todos os arquivos simultaneamente na memória.
+
+Não executar centenas de requisições simultâneas.
+
+## 3.1 Relatório de importação
+
+Criar uma Central de Importação mostrando:
+
+- Arquivos encontrados.
+- Arquivos importados.
+- Arquivos duplicados.
+- Arquivos ignorados.
+- Arquivos incompatíveis.
+- Arquivos com erros.
+- Músicas sem capa.
+- Músicas sem artista.
+- Músicas sem álbum.
+
+Mostrar progresso em tempo real.
+
+Permitir pausar, continuar e cancelar operações.
+
+O usuário deverá conseguir entender exatamente o que aconteceu com cada arquivo.
+
+---
+
+# 4. CORREÇÃO DEFINITIVA DAS CAPAS DAS MÚSICAS
+
+Outro problema muito importante: a maioria das músicas de determinadas bibliotecas aparece sem capa.
+
+Quero resolver isso de maneira estrutural, não simplesmente trocar o ícone de ausência por outra imagem genérica.
+
+## 4.1 Sistema inteligente de recuperação
+
+Implementar uma sequência de recuperação:
+
+1. Extrair a capa incorporada ao arquivo.
+2. Procurar imagens de capa na pasta correspondente.
+3. Procurar capas já existentes de outras faixas do mesmo álbum.
+4. Pesquisar em provedores externos de metadados e capas.
+5. Utilizar identificadores confiáveis, como MusicBrainz ID e ISRC quando disponíveis.
+6. Permitir pesquisa manual como alternativa.
+
+## 4.2 Formatos de imagens incorporadas
+
+Implementar e testar:
+
+- MP3: ID3/APIC.
+- FLAC: FLAC Pictures e Vorbis Comments.
+- M4A/MP4: covr.
+- OGG e OPUS: imagens disponíveis nos metadados.
+- WAV: imagens e tags suportadas pelo parser.
+- Outros formatos quando houver suporte real.
+
+Validar as imagens, corrigir orientação, gerar miniaturas e tratar arquivos corrompidos.
+
+## 4.3 Central de recuperação de capas
+
+Criar a função:
+
+"CORRIGIR CAPAS DA BIBLIOTECA".
+
+Ela deverá:
+
+- Examinar toda a biblioteca.
+- Encontrar músicas sem capa.
+- Pesquisar automaticamente em lotes.
+- Mostrar progresso.
+- Permitir pausar e continuar.
+- Armazenar capas recuperadas.
+- Evitar pesquisas repetidas desnecessárias.
+- Permitir substituir capas incorretas.
+- Preservar capas personalizadas.
+- Mostrar músicas para as quais nenhuma correspondência confiável foi encontrada.
+
+## 4.4 Associação correta
+
+Não associar capas apenas porque duas músicas possuem nomes parecidos.
+
+Considerar título, artista, álbum, edição, versão, duração e identificadores disponíveis.
+
+Não associar a capa de um remix a uma versão original sem confirmação confiável.
+
+## 4.5 Cache permanente
+
+Implementar:
+
+- Cache persistente.
+- Miniaturas em tamanhos apropriados.
+- Identificadores estáveis.
+- Cache de imagens externas.
+- Recuperação após reiniciar o aplicativo.
+- Limpeza controlada do cache.
+- Evitar imagens repetidas desnecessariamente.
+
+## 4.6 Exibição global
+
+As capas deverão aparecer corretamente em:
+
+- Biblioteca.
+- Faixas.
+- Playlists.
+- Álbuns.
+- Artistas.
+- Player compacto.
+- Player expandido.
+- Fila.
+- Histórico.
+- Favoritos.
+- Notificações, quando suportadas.
+- Controles de mídia do sistema, quando suportados.
+
+Não permitir que uma capa apareça em uma tela e desapareça em outra.
+
+---
+
+# 5. IDENTIFICAÇÃO CORRETA DE ARTISTAS E METADADOS
+
+Outro problema identificado é a exibição de "Artista Desconhecido" mesmo em músicas que deveriam possuir artista identificado.
+
+Corrigir a extração de metadados.
+
+Implementar leitura e normalização de:
+
+- Título.
+- Artista.
+- Artista do álbum.
+- Álbum.
+- Gênero.
+- Ano.
+- Número da faixa.
+- Número do disco.
+- Duração.
+- Compositor.
+- Identificadores disponíveis.
+- Capa.
+
+Utilizar parsers adequados aos formatos.
+
+Não aplicar limites de tempo arbitrários que façam músicas maiores ou arquivos mais lentos perderem seus metadados sem necessidade.
+
+Criar uma estratégia de tentativas e recuperação.
+
+Se os metadados estiverem incompletos, realizar pesquisa externa opcional.
+
+Permitir edição manual.
+
+Preservar metadados originais quando não houver confirmação de uma substituição.
+
+Criar um editor de metadados em lote.
+
+---
+
+# 6. SISTEMA DE BUSCA AUTOMÁTICA DE MÚSICAS E LETRAS
+
+O sistema de busca automática ainda não foi implementado de maneira completa.
+
+Quero uma experiência semelhante à praticidade do Lark Player, mas com identidade própria.
+
+Não confundir a pesquisa da biblioteca com a busca externa de informações.
+
+## 6.1 Busca automática de letras
+
+Quando uma música começar a tocar, o aplicativo deverá:
+
+1. Identificar o título.
+2. Identificar o artista.
+3. Identificar o álbum e a versão, quando disponíveis.
+4. Pesquisar letras em fontes compatíveis.
+5. Comparar os resultados.
+6. Selecionar correspondências confiáveis.
+7. Associar a letra à música.
+8. Salvar localmente.
+9. Disponibilizar a letra offline.
+
+Não mostrar letras de músicas diferentes por causa de títulos parecidos.
+
+Se a correspondência não for confiável, mostrar alternativas para o usuário confirmar.
+
+## 6.2 Pesquisa manual de letras
+
+Criar um botão para pesquisar letras.
+
+Permitir pesquisar por:
+
+- Nome da música.
+- Artista.
+- Álbum.
+- Trechos conhecidos, quando a fonte permitir.
+
+Mostrar resultados com identificação da fonte.
+
+## 6.3 Letras sincronizadas
+
+Implementar suporte a:
+
+- LRC.
+- Letras sincronizadas por linha.
+- Letras simples.
+- Sincronização manual.
+- Ajuste de atraso.
+- Modo karaokê.
+- Destaque da linha atual.
+- Rolagem automática.
+
+A sincronização deverá acompanhar o tempo real da reprodução.
+
+## 6.4 Experiência inspirada no Lark Player
+
+Quero eliminar a dependência excessiva de baixar arquivos TXT ou LRC manualmente.
+
+O usuário deverá conseguir pesquisar, selecionar e associar uma letra diretamente dentro do aplicativo.
+
+Depois de associada, ela deverá permanecer salva na biblioteca.
+
+Se não existir uma letra disponível, apresentar uma mensagem clara e oferecer alternativas.
+
+Respeitar direitos autorais, licenças e termos dos provedores. Não copiar letras de fontes sem autorização.
+
+## 6.5 Assistente experimental de IA
+
+Criar uma possibilidade futura de análise de áudio e transcrição de vocais.
+
+A IA poderá:
+
+- Analisar áudio.
+- Detectar possíveis trechos cantados.
+- Gerar uma transcrição provisória.
+- Apresentar nível de confiança.
+- Permitir correção manual.
+- Gerar estrutura sincronizada quando tecnicamente possível.
+
+Não afirmar que uma transcrição está correta sem validação.
+
+A IA não deverá enviar músicas privadas para serviços externos sem consentimento explícito.
+
+---
+
+# 7. SUPORTE REAL A FORMATOS DE ÁUDIO
+
+O aplicativo atualmente precisa evoluir para além do MP3.
+
+Implementar uma matriz de compatibilidade por plataforma e codec.
+
+Avaliar suporte a:
+
+- MP3.
+- WAV.
+- FLAC.
+- AAC.
+- M4A.
+- ALAC.
+- OGG.
+- OPUS.
+- WMA.
+- AIFF.
+- APE.
+- AC3.
+- DTS, quando houver suporte adequado.
+
+Distinguir claramente:
+
+- Reconhecimento.
+- Leitura de metadados.
+- Decodificação.
+- Reprodução.
+- Conversão.
+
+Não classificar um formato como reproduzível apenas pela extensão.
+
+Utilizar decodificadores apropriados e avaliar FFmpeg ou alternativas compatíveis quando necessário.
+
+Carregar módulos pesados sob demanda.
+
+---
+
+# 8. SUPORTE A VÍDEOS, IMAGENS E DOCUMENTOS
+
+Expandir a compatibilidade real.
+
+## Vídeos
+
+Avaliar:
+
+MP4, MKV, WebM, MOV, AVI, MPEG, M4V, 3GP, TS e MTS.
+
+Implementar reprodução com controles, progresso, busca, volume, tela cheia, legendas quando suportadas e continuidade da reprodução.
+
+## Imagens
+
+Avaliar:
+
+JPG, JPEG, PNG, WebP, GIF, BMP, TIFF, HEIC, HEIF e SVG sanitizado.
+
+Implementar galeria com visualização, zoom, navegação, organização e informações do arquivo.
+
+## Documentos
+
+Avaliar:
+
+PDF, TXT, MD, CSV, RTF, DOCX, XLSX e PPTX.
+
+Implementar visualização compatível, pesquisa quando possível, organização e compartilhamento.
+
+Não afirmar suporte completo a um formato se ele apenas aparece na lista de arquivos.
+
+---
+
+# 9. PLAYER MUSICAL PROFISSIONAL
+
+Aprimorar o player para oferecer experiência de alto nível.
+
+Implementar ou aperfeiçoar:
+
+- Play e pause.
+- Próxima e anterior.
+- Barra de progresso.
+- Controle de volume.
+- Reprodução aleatória.
+- Repetição.
+- Fila de reprodução.
+- Histórico.
+- Favoritos.
+- Letras.
+- Temporizador de sono.
+- Velocidade de reprodução.
+- Crossfade.
+- Gapless playback quando suportado.
+- Transições suaves.
+- Player expandido.
+- Cores dinâmicas baseadas na capa.
+- Gestos de navegação.
+- Controles do sistema.
+
+Garantir consistência entre player compacto e expandido.
+
+## 9.1 Player mobile
+
+Criar uma experiência mobile moderna, elegante e imersiva.
+
+Utilizar como referência conceitual o player apresentado anteriormente pelo usuário:
+
+- Fundo AMOLED escuro.
+- Capa quadrada em destaque.
+- Fundo com desfoque derivado da capa.
+- Barra de progresso elegante.
+- Controles bem posicionados.
+- Acesso rápido à fila.
+- Letras integradas.
+- Interface sem excesso de elementos.
+
+Não copiar marcas, logotipos ou identidade visual de terceiros.
+
+---
+
+# 10. EQUALIZADOR E AUDIO LAB
+
+O equalizador precisa ter funcionamento real, além de uma interface profissional.
+
+Implementar:
+
+- Equalizador de 10 bandas.
+- Equalizador de 15 bandas.
+- Equalizador de 31 bandas.
+- Pré-amplificação.
+- Controle em dB.
+- Bypass.
+- Perfis personalizados.
+- Presets.
+- Comparação A/B.
+- Bass Boost.
+- Loudness.
+- Limiter.
+- Compressor.
+- Reverberação.
+- Balanço estéreo.
+- Áudio mono.
+
+Todos os efeitos deverão alterar efetivamente o processamento de áudio.
+
+Não criar controles decorativos.
+
+Revisar o Audio Lab existente e preservar recursos que já funcionam.
+
+Otimizar processamento para dispositivos modestos.
+
+---
+
+# 11. REDESIGN DO EQUALIZADOR E THEME STUDIO
+
+O usuário relatou que as interfaces de seleção do equalizador e personalização estão visualmente desagradáveis.
+
+Realizar uma reformulação completa dessas áreas.
+
+## Equalizador
+
+Criar:
+
+- Gráficos claros.
+- Controles modernos.
+- Sliders precisos.
+- Presets organizados.
+- Indicadores de valores.
+- Layout responsivo.
+- Animações discretas.
+- Interface profissional.
+
+## Theme Studio
+
+Permitir personalizar:
+
+- Cores.
+- Gradientes.
+- Transparência.
+- Desfoque.
+- Bordas.
+- Arredondamento.
+- Tipografia.
+- Animações.
+- Cartões.
+- Player.
+- Elementos da biblioteca.
+
+Oferecer visualização em tempo real.
+
+Preservar os temas existentes.
+
+## BLUE — OCEANO
+
+Manter o conceito azul e roxo inspirado nas referências de Gojo fornecidas pelo usuário.
+
+Não descaracterizar a identidade do tema.
+
+## Papéis de parede desktop
+
+REGRA ABSOLUTA:
+
+Os papéis de parede desktop já aprovados estão perfeitos.
+
+Não substituir, redesenhar, remover, recortar de maneira destrutiva ou alterar sua identidade visual.
+
+Preservar os arquivos originais.
+
+---
+
+# 12. RECURSOS INTELIGENTES DA BIBLIOTECA
+
+Implementar ou aperfeiçoar:
+
+- Pesquisa universal.
+- Filtros.
+- Organização por artista.
+- Organização por álbum.
+- Organização por gênero.
+- Favoritos.
+- Histórico.
+- Estatísticas.
+- Editor de metadados.
+- Identificação de duplicados.
+- Recuperação de capas.
+- Playlists inteligentes.
+- Gerenciamento de armazenamento.
+
+As playlists inteligentes não devem ser criadas automaticamente na primeira instalação sem escolha do usuário.
+
+Permitir criação e personalização.
+
+Criar sugestões inteligentes sem alterar a biblioteca sem autorização.
+
+---
+
+# 13. NOVOS RECURSOS E DIFERENCIAIS
+
+Quero evoluir o NEXUS MEDIA com funcionalidades que agreguem valor real.
+
+## 13.1 Letras sincronizadas
+
+Integração com o player e modo karaokê.
+
+## 13.2 Histórico inteligente
+
+Registrar reproduções recentes, com opção de limpar e controlar privacidade.
+
+## 13.3 Transições profissionais
+
+Crossfade, gapless e transições configuráveis.
+
+## 13.4 Pesquisa universal
+
+Pesquisar músicas, artistas, álbuns, playlists, vídeos, imagens e documentos.
+
+## 13.5 Tema dinâmico
+
+Adaptar cores do player à capa da música.
+
+## 13.6 Visualizador de áudio
+
+Visualizadores reativos ao áudio real.
+
+Incluir opção de economia de bateria.
+
+## 13.7 Temporizador de sono
+
+Parar a reprodução após tempo definido ou ao final da faixa.
+
+## 13.8 Sincronização entre dispositivos
+
+Implementar sincronização opcional de configurações, playlists e metadados.
+
+Não enviar automaticamente arquivos pessoais para a nuvem.
+
+## 13.9 Backup e restauração
+
+Permitir exportar e recuperar:
+
+- Playlists.
+- Configurações.
+- Temas.
+- Favoritos.
+- Metadados personalizados.
+- Histórico, quando desejado.
+
+## 13.10 Estatísticas
+
+Mostrar:
+
+- Faixas reproduzidas.
+- Artistas mais ouvidos.
+- Álbuns mais ouvidos.
+- Tempo de reprodução.
+- Atividade por período.
+
+## 13.11 Gestos
+
+Implementar gestos configuráveis no player.
+
+## 13.12 Controles de sistema
+
+Implementar atalhos de teclado, integração com controles de mídia e notificações quando suportados.
+
+## 13.13 Gerenciador de limpeza
+
+Encontrar duplicados, arquivos inválidos e referências quebradas.
+
+Nunca apagar arquivos sem confirmação.
+
+## 13.14 Widgets
+
+Avaliar widgets para dispositivos que ofereçam suporte.
+
+---
+
+# 14. DOWNLOAD CENTER, TRANSFERÊNCIA LAN E GERENCIADOR DE ARQUIVOS
+
+Revisar todas as funcionalidades existentes.
+
+## Download Center
+
+- Gerenciar downloads.
+- Mostrar progresso.
+- Tratar falhas.
+- Permitir retomar quando suportado.
+- Evitar arquivos duplicados.
+- Integrar downloads à biblioteca automaticamente quando autorizados.
+
+## Transferência LAN
+
+Preservar e aprimorar:
+
+- Pareamento.
+- Tokens.
+- Permissões.
+- PIN.
+- Integridade SHA-256.
+- Controle de dispositivos.
+- Progresso.
+- Tratamento de falhas.
+
+Evitar armazenar arquivos enormes inteiramente na memória.
+
+Implementar streaming ou processamento em partes quando apropriado.
+
+Revisar rate limiting, sessões, TLS e validação de uploads.
+
+## File Manager
+
+Permitir visualizar e organizar arquivos dentro dos limites das permissões.
+
+Não apagar ou mover arquivos silenciosamente.
+
+---
+
+# 15. NAVEGAÇÃO MOBILE E BOTÃO VOLTAR
+
+O usuário relatou que pressionar Voltar no celular fecha o aplicativo em vez de retornar à tela anterior.
+
+Corrigir esse comportamento.
+
+Ordem esperada:
+
+1. Fechar modal aberto.
+2. Fechar drawer ou menu lateral.
+3. Fechar fila ou sobreposição.
+4. Recolher o player expandido.
+5. Voltar à tela anterior.
+6. Retornar à página inicial.
+7. Sair somente quando estiver realmente na raiz.
+
+Implementar tratamento correto de:
+
+- History API.
+- Popstate.
+- Navegação React.
+- Botão físico Android.
+- Capacitor backButton, se utilizado.
+- Gestos de navegação.
+
+Evitar listeners duplicados e conflitos entre navegação interna e histórico do navegador.
+
+---
+
+# 16. DESIGN E EXPERIÊNCIA VISUAL
+
+O NEXUS MEDIA deve apresentar identidade visual própria.
+
+Objetivos:
+
+- Aparência premium.
+- Design consistente.
+- Navegação intuitiva.
+- Animações suaves.
+- Interface limpa.
+- Hierarquia visual clara.
+- Boa legibilidade.
+- Responsividade verdadeira.
+
+Revisar todas as telas.
+
+## Desktop
+
+Aprimorar:
+
+- Biblioteca.
+- Playlists.
+- Álbuns.
+- Artistas.
+- Pesquisa.
+- Fila.
+- Player expandido.
+- Equalizador.
+- Theme Studio.
+- File Manager.
+- Audio Lab.
+- Conversor.
+- Galeria.
+- Documentos.
+- Download Center.
+- Transferência LAN.
+- Configurações.
+
+## Mobile
+
+Aprimorar:
+
+- Navegação inferior.
+- Biblioteca.
+- Player.
+- Player expandido.
+- Pesquisa.
+- Playlists.
+- Álbuns.
+- Artistas.
+- Fila.
+- Equalizador.
+- Theme Studio.
+- Galeria.
+- Documentos.
+- Gerenciamento de arquivos.
+
+Garantir que as interfaces não sejam simplesmente versões comprimidas da experiência desktop.
+
+---
+
+# 17. DESEMPENHO
+
+O aplicativo deverá funcionar bem também em dispositivos modestos.
+
+Implementar:
+
+- Lazy loading.
+- Virtualização de listas.
+- Cache inteligente.
+- Processamento em Workers.
+- Importação incremental.
+- Carregamento sob demanda.
+- Limpeza de memória.
+- Controle de concorrência.
+- Miniaturas otimizadas.
+- Evitar re-renderizações desnecessárias.
+- Carregamento de módulos pesados somente quando utilizados.
+
+Testar bibliotecas grandes.
+
+Evitar travamentos durante importação, pesquisa de capas e reprodução.
+
+---
+
+# 18. SEGURANÇA E PRIVACIDADE
+
+Revisar permissões, armazenamento, transferência, downloads e dados pessoais.
+
+Implementar:
+
+- Validação de arquivos.
+- Proteção contra arquivos malformados.
+- Controle de permissões.
+- Proteção de sessões e tokens.
+- Rate limiting.
+- Tratamento seguro de uploads.
+- Proteção de dados locais.
+- Controle de compartilhamento.
+- Confirmação antes de exclusões.
+- Política clara de privacidade.
+
+Não enviar músicas, imagens ou documentos privados a serviços externos sem consentimento explícito.
+
+---
+
+# 19. COMPATIBILIDADE E ARQUITETURA
+
+Analisar a arquitetura existente antes de escolher as mudanças.
+
+Preservar a estrutura React, TypeScript e Vite quando adequada.
+
+Avaliar integração nativa para Android e iOS sem destruir a experiência PWA e desktop.
+
+Organizar o código em módulos com responsabilidades claras.
+
+Evitar componentes gigantes e serviços excessivamente acoplados.
+
+Criar interfaces consistentes para provedores de armazenamento, metadados, capas, letras e reprodução.
+
+Não adicionar bibliotecas desnecessárias.
+
+Documentar dependências e requisitos.
+
+---
+
+# 20. TESTES OBRIGATÓRIOS
+
+Não considerar a atualização concluída sem testar as funcionalidades principais.
+
+## Importação
+
+Testar bibliotecas com:
+
+- 100 músicas.
+- 500 músicas.
+- 1.000 músicas.
+- 5.000 músicas.
+
+Verificar arquivos duplicados, arquivos corrompidos, permissões, interrupções e recuperação.
+
+## Metadados e capas
+
+Testar MP3, FLAC, M4A, WAV, OGG e OPUS com:
+
+- Capas incorporadas.
+- Capas externas.
+- Metadados incompletos.
+- Artistas desconhecidos.
+- Álbuns com várias faixas.
+- Arquivos com nomes duplicados.
+
+## Letras
+
+Testar pesquisa, associação, edição, sincronização, persistência e funcionamento offline.
+
+## Player
+
+Testar fila, reprodução, crossfade, gapless quando suportado, efeitos, histórico e controles do sistema.
+
+## Navegação
+
+Testar botão Voltar em dispositivos reais.
+
+## Interface
+
+Testar PC, tablet e celular.
+
+## Segurança
+
+Testar permissões, arquivos inválidos, uploads e transferências.
+
+## Regressão
+
+Garantir que funcionalidades antigas continuem funcionando.
+
+---
+
+# 21. ENTREGA FINAL
+
+Quero uma entrega profissional e verificável.
+
+Ao concluir:
+
+1. Informar todos os arquivos modificados.
+2. Explicar as mudanças realizadas.
+3. Informar funcionalidades concluídas.
+4. Informar funcionalidades parciais.
+5. Informar limitações de cada plataforma.
+6. Informar integrações externas necessárias.
+7. Informar testes executados.
+8. Apresentar resultados reais dos testes.
+9. Informar problemas ainda existentes.
+10. Disponibilizar o projeto completo atualizado.
+11. Fornecer instruções de instalação e execução.
+12. Fornecer instruções de build e distribuição.
+13. Documentar migrações sem perda de dados.
+
+Não afirmar que um recurso está concluído quando existe apenas a interface.
+
+Não afirmar que uma integração funciona sem conexão real.
+
+Não declarar que os testes passaram sem executá-los.
+
+---
+
+# 22. ORDEM DE EXECUÇÃO
+
+Priorizar o trabalho nesta ordem:
+
+FASE 1 — Correções críticas:
+- Varredura geral do armazenamento acessível.
+- Importação em massa.
+- Identificação correta de artistas.
+- Recuperação automática de capas.
+- Reprodução real dos formatos.
+- Botão Voltar no celular.
+
+FASE 2 — Inteligência musical:
+- Pesquisa automática de letras.
+- Associação de letras.
+- Sincronização.
+- Pesquisa de metadados.
+- Assistente experimental de IA.
+
+FASE 3 — Experiência musical:
+- Player profissional.
+- Equalizador funcional.
+- Audio Lab.
+- Fila.
+- Histórico.
+- Playlists inteligentes.
+- Visualizadores.
+
+FASE 4 — Interface:
+- Redesign mobile e desktop.
+- Equalizador.
+- Theme Studio.
+- Tema BLUE — OCEANO.
+- Preservação dos papéis de parede.
+
+FASE 5 — Plataforma multimídia:
+- Vídeos.
+- Galeria.
+- Documentos.
+- Download Center.
+- File Manager.
+- Transferência LAN.
+
+FASE 6 — Finalização:
+- Desempenho.
+- Segurança.
+- Acessibilidade.
+- Testes.
+- Documentação.
+- Preparação para lançamento.
+
+Se uma fase depender de outra, respeitar as dependências técnicas. Não sacrificar a qualidade para terminar tudo rapidamente.
+
+---
+
+# RESULTADO FINAL ESPERADO
+
+Quero que o NEXUS MEDIA seja uma plataforma multimídia completa, com uma experiência musical de alto nível e gerenciamento inteligente dos arquivos disponíveis no dispositivo.
+
+O usuário deverá conseguir instalar o aplicativo, conceder as permissões apropriadas e encontrar automaticamente suas músicas, vídeos, imagens e documentos, sem precisar importar arquivos individualmente ou selecionar repetidamente a mesma pasta.
+
+As músicas deverão apresentar capas e metadados sempre que for possível recuperá-los.
+
+As letras deverão ser pesquisadas e associadas automaticamente quando houver fontes e correspondências confiáveis.
+
+O player deverá oferecer uma experiência moderna, fluida e profissional.
+
+O equalizador deverá realmente processar o áudio.
+
+O aplicativo deverá ser rápido, seguro, responsivo e confiável.
+
+Preserve tudo o que já funciona, corrija profundamente os problemas existentes e entregue uma evolução verdadeira.
+
+**NEXUS MEDIA — YOUR MEDIA. YOUR SPACE. YOUR EXPERIENCE.**
+
+Não quero apenas um aplicativo visualmente bonito.
+
+Quero um produto que funcione de verdade, tenha personalidade própria e seja bom o suficiente para ser apresentado publicamente como um aplicativo multimídia profissional.

@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS MEDIA",
+  "description": "Your Media. Your Space. Your Experience. Ecossistema multimídia local-first com reprodutor de áudio e vídeo, equalizador real, Download Center e dois temas exclusivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

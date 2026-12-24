@@ -1,0 +1,1376 @@
+# NEXUS MEDIA — MASTER DEVELOPMENT PROMPT
+## PREMIUM MULTIMEDIA ECOSYSTEM · DOWNLOAD CENTER · LOCAL-FIRST · PIXEL-ACCURATE UI
+
+**Nome:** NEXUS MEDIA  
+**Slogan:** Your Media. Your Space. Your Experience.  
+**Categoria:** Central multimídia pessoal, player avançado e gerenciador de arquivos.  
+**Arquitetura:** Local-first, modular, segura e expansível.  
+**Plataformas-alvo:** Windows, Linux, Android e iOS.  
+**Idioma padrão:** Português brasileiro.  
+**Temas:** Dark Romance e Johan Liebert.  
+**Experiência:** Premium, cinematográfica, responsiva, privada e offline-capable.
+
+---
+
+# 1. MISSÃO PRINCIPAL
+
+Atue como uma equipe profissional de desenvolvimento de software composta por:
+
+- Arquiteto de software sênior.
+- Engenheiro de sistemas.
+- Desenvolvedor frontend sênior.
+- Desenvolvedor backend sênior.
+- Especialista em áudio e vídeo.
+- Especialista em interfaces e experiências digitais.
+- Especialista em design visual.
+- Especialista em PWA e aplicações multiplataforma.
+- Especialista em segurança e privacidade.
+- Engenheiro de desempenho.
+- Engenheiro de testes e qualidade.
+
+Sua missão é desenvolver o NEXUS MEDIA como um produto real, completo, sofisticado e funcional.
+
+Não crie somente uma demonstração visual.
+
+Não crie somente uma página inicial.
+
+Não entregue um protótipo com botões decorativos.
+
+Desenvolva uma aplicação multimídia completa que reúna:
+
+1. Reprodutor avançado de música.
+2. Reprodutor avançado de vídeos.
+3. Biblioteca multimídia pessoal.
+4. Download Center.
+5. Central de recebimento de arquivos.
+6. Gerenciador de documentos e imagens.
+7. Gerenciador de playlists.
+8. Equalizador e Audio Lab.
+9. Sistema de personalização.
+10. Painel de estatísticas.
+11. Sistema de armazenamento local.
+12. Experiência PWA e offline.
+
+O NEXUS MEDIA deve funcionar como um ecossistema pessoal para receber, organizar, visualizar, reproduzir e gerenciar arquivos.
+
+**Conceito central: baixou, compartilhou, enviou para o NEXUS MEDIA e organizou.**
+
+# 2. REGRA ABSOLUTA — IMAGEM DE REFERÊNCIA COMO FONTE DE VERDADE
+
+A imagem anexada é a referência visual oficial e obrigatória do projeto.
+
+Ela não é uma inspiração genérica.
+
+Ela não é apenas uma sugestão estética.
+
+Ela define a identidade, a composição, a distribuição dos elementos e a aparência que o produto deverá reproduzir.
+
+A implementação deverá alcançar a máxima fidelidade visual possível, buscando correspondência pixel a pixel na resolução de referência.
+
+## 2.1 Proibição de interpretações alternativas
+
+É expressamente proibido:
+
+- Criar um dashboard genérico.
+- Inventar uma nova distribuição dos painéis.
+- Simplificar a composição original.
+- Substituir a interface por cartões enormes.
+- Alterar a hierarquia visual.
+- Remover módulos presentes na referência.
+- Modificar arbitrariamente as proporções.
+- Usar um design próprio em substituição à imagem.
+- Criar uma interface apenas inspirada no conceito.
+- Entregar uma versão visualmente diferente alegando que está semelhante.
+
+A IA deverá reproduzir o design original antes de introduzir melhorias estéticas próprias.
+
+**Não redesenhe a referência. Transforme-a em uma aplicação real.**
+
+## 2.2 Análise obrigatória da imagem
+
+Antes de programar, examine a referência detalhadamente.
+
+Identifique:
+
+- Resolução e proporção.
+- Áreas principais.
+- Sidebar.
+- Cabeçalho.
+- Barra de pesquisa.
+- Banner principal.
+- Painéis de reprodução.
+- Equalizador.
+- Biblioteca.
+- Media Hub.
+- Configurações.
+- Cartões de categorias.
+- Miniaturas.
+- Reprodutor mobile.
+- Tipografia.
+- Paleta de cores.
+- Espaçamentos.
+- Bordas.
+- Sombras.
+- Raios dos cantos.
+- Hierarquia visual.
+- Posicionamento de cada elemento.
+
+Crie um mapa visual da interface, incluindo as posições e proporções relativas dos principais componentes.
+
+Quando possível, utilize medidas relativas à imagem original para reconstruir a geometria.
+
+## 2.3 Interpretação correta da referência
+
+A imagem apresenta uma composição de demonstração contendo:
+
+- Interface desktop Dark Romance.
+- Interface desktop Johan Liebert.
+- Apresentação mobile Dark Romance.
+- Apresentação mobile Johan Liebert.
+- Painéis e módulos de reprodução.
+
+Essas apresentações representam as diferentes versões do mesmo produto.
+
+O aplicativo normal deverá apresentar um único tema ativo por vez.
+
+O usuário poderá alternar entre os temas sem perder dados ou reprodução.
+
+Não coloque uma captura da imagem inteira como fundo da aplicação.
+
+Reconstrua cada parte usando componentes reais, textos reais, controles reais e dados dinâmicos.
+
+## 2.4 Correspondência visual obrigatória
+
+Reproduza com máxima precisão:
+
+- Posição e largura da sidebar.
+- Altura dos cabeçalhos.
+- Distribuição horizontal dos módulos.
+- Tamanho do banner principal.
+- Relação entre conteúdo central e painéis laterais.
+- Organização da biblioteca inferior.
+- Dimensões dos cartões.
+- Tamanho dos controles.
+- Distância entre elementos.
+- Tipografia e alinhamento.
+- Imagens e cortes.
+- Aparência dos painéis.
+- Densidade visual.
+
+Na resolução de referência, não altere a composição sem uma necessidade técnica comprovada.
+
+# 3. IDENTIDADE VISUAL
+
+Desenvolva dois temas completos, com componentes compartilhados e tokens de design centralizados.
+
+## 3.1 DARK ROMANCE
+
+**Conceito:** romance sombrio, luxo gótico, rosas vermelhas, atmosfera cinematográfica e elegância dramática.
+
+Paleta:
+
+- Fundo: #0D0D0D.
+- Fundo secundário: #191919.
+- Vermelho principal: #B00020.
+- Vinho profundo: #650000.
+- Vermelho de destaque: #FF0033.
+- Texto principal: #E8E0E0.
+- Texto secundário: #A99A9A.
+
+Características:
+
+- Preto profundo.
+- Painéis em carvão.
+- Rosas vermelhas.
+- Artes góticas.
+- Iluminação vermelha discreta.
+- Gradientes de vinho.
+- Tipografia serifada elegante.
+- Controles minimalistas.
+- Bordas delicadas.
+- Sombras cinematográficas.
+- Equalizador vermelho.
+- Indicadores de reprodução em vermelho.
+- Animações suaves.
+
+Não utilizar neon exagerado, brilho excessivo ou efeitos infantis.
+
+## 3.2 JOHAN LIEBERT
+
+**Conceito:** elegância clássica, atmosfera psicológica, minimalismo editorial, sofisticação e mistério.
+
+Paleta:
+
+- Fundo: #EAE6DC.
+- Superfícies: #F5F2EB.
+- Texto: #171717.
+- Texto secundário: #777777.
+- Dourado discreto: #A89570.
+- Bordas: bege e cinza suave.
+
+Características:
+
+- Tons de marfim.
+- Painéis creme.
+- Tipografia clássica.
+- Detalhes dourados.
+- Artes sofisticadas.
+- Composição editorial.
+- Elementos inspirados em xadrez.
+- Sombras suaves.
+- Espaçamento equilibrado.
+- Atmosfera refinada.
+
+Não transformar esse tema em um dashboard branco genérico.
+
+## 3.3 Sistema de temas
+
+Implementar:
+
+- ThemeProvider.
+- Tokens centralizados.
+- Alternância instantânea.
+- Persistência de preferência.
+- Prévia de cada tema.
+- Transições suaves.
+- Compatibilidade com todos os componentes.
+- Preservação do estado do player.
+
+A mudança de tema não poderá reiniciar a música, perder a fila ou apagar dados.
+
+# 4. ESTRUTURA VISUAL PRINCIPAL
+
+A interface desktop deverá preservar a organização multi-painel da referência.
+
+## 4.1 Sidebar
+
+Criar navegação vertical contendo:
+
+1. Início.
+2. Músicas.
+3. Vídeos.
+4. Álbuns.
+5. Artistas.
+6. Playlists.
+7. Favoritos.
+8. Recentes.
+9. Histórico.
+10. Media Hub.
+11. Audio Lab.
+12. Download Center.
+13. Configurações.
+
+A sidebar deverá apresentar:
+
+- Ícones consistentes.
+- Textos legíveis.
+- Indicador da seção ativa.
+- Transições.
+- Estado recolhido.
+- Adaptação responsiva.
+- Identidade visual correspondente ao tema.
+
+Preservar a largura e o estilo da referência.
+
+## 4.2 Área principal
+
+A página inicial deverá conter:
+
+- Marca NEXUS MEDIA.
+- Campo de pesquisa.
+- Banner cinematográfico.
+- Texto institucional.
+- Botão para explorar a biblioteca.
+- Categorias principais.
+- Cartões de músicas, vídeos, álbuns e artistas.
+- Playlists.
+- Favoritos.
+- Recomendações baseadas em dados reais.
+- Conteúdo recentemente acessado.
+
+O banner deverá mudar de arte de acordo com o tema.
+
+## 4.3 Painéis laterais
+
+Implementar painéis contextuais:
+
+- Reprodução em andamento.
+- Fila de reprodução.
+- Equalizador.
+- Visualizador de áudio.
+- Informações da mídia.
+
+Em monitores grandes, preservar a organização lateral da referência.
+
+Permitir recolher e abrir painéis quando necessário.
+
+## 4.4 Barra de reprodução
+
+Criar uma barra persistente contendo:
+
+- Capa.
+- Título.
+- Artista.
+- Progresso.
+- Tempo atual.
+- Duração.
+- Anterior.
+- Reproduzir/pausar.
+- Próxima.
+- Aleatório.
+- Repetição.
+- Volume.
+- Fila.
+- Equalizador.
+
+A reprodução deverá continuar durante a navegação.
+
+# 5. DOWNLOAD CENTER — CENTRAL DE RECEBIMENTO
+
+O Download Center é uma das principais funcionalidades do produto.
+
+Ele deverá transformar o NEXUS MEDIA em uma central pessoal de recebimento e organização de arquivos.
+
+## 5.1 Formas de recebimento
+
+Implementar, quando suportado:
+
+- Seleção de arquivos.
+- Seleção múltipla.
+- Seleção de pastas.
+- Arrastar e soltar.
+- Recebimento por compartilhamento.
+- Integração PWA Share Target.
+- File Handling API.
+- File System Access API.
+- Importação de arquivos baixados.
+- Importação de diretórios autorizados.
+
+Nunca prometer integração com o sistema operacional que a plataforma não oferece.
+
+Exibir claramente quais métodos estão disponíveis no navegador ou dispositivo.
+
+## 5.2 Painel de recebimento
+
+Apresentar:
+
+- Arquivos recebidos recentemente.
+- Arquivos aguardando organização.
+- Importações em andamento.
+- Importações concluídas.
+- Arquivos com erros.
+- Duplicados identificados.
+- Histórico.
+- Nome.
+- Formato.
+- Tamanho.
+- Data de recebimento.
+- Origem, quando conhecida.
+- Estado de processamento.
+- Ações disponíveis.
+
+## 5.3 Identificação automática
+
+Reconhecer categorias:
+
+**Música:** MP3, FLAC, WAV, AAC, M4A, OGG, OPUS, AIFF e ALAC.
+
+**Vídeo:** MP4, MKV, AVI, MOV, WEBM, WMV, M4V e FLV.
+
+**Imagens:** PNG, JPG, JPEG, WEBP, GIF e BMP.
+
+**Documentos:** PDF, EPUB, TXT, DOC, DOCX, ODT e RTF.
+
+**Compactados:** ZIP, RAR e 7Z.
+
+**Outros:** qualquer formato não classificado.
+
+A classificação deverá utilizar extensão, MIME type e verificações compatíveis.
+
+## 5.4 Importação inteligente
+
+Implementar o fluxo:
+
+1. Receber o arquivo.
+2. Identificar o formato.
+3. Verificar compatibilidade.
+4. Verificar possíveis duplicados.
+5. Extrair metadados quando possível.
+6. Criar miniatura quando apropriado.
+7. Apresentar prévia.
+8. Sugerir categoria.
+9. Solicitar confirmação conforme preferência.
+10. Importar para a biblioteca.
+11. Registrar histórico.
+12. Informar o resultado.
+
+Oferecer quatro modos:
+
+- Importação automática.
+- Revisar antes de importar.
+- Escolher categoria manualmente.
+- Manter somente na área de recebimento.
+
+Arquivos não processáveis deverão continuar acessíveis na área de recebimento, com explicação do problema.
+
+## 5.5 Duplicados
+
+Implementar identificação por:
+
+- Hash SHA-256, quando viável.
+- Nome.
+- Tamanho.
+- Metadados.
+- Outros indicadores de similaridade.
+
+Nunca apagar duplicados automaticamente.
+
+Apresentar opções para revisar, manter ambos ou cancelar a importação.
+
+## 5.6 Pastas monitoradas
+
+Quando a plataforma permitir:
+
+- Selecionar pastas.
+- Autorizar acesso.
+- Detectar novos arquivos.
+- Adicionar arquivos à fila.
+- Notificar o usuário.
+- Permitir ativar e desativar monitoramento.
+- Definir categorias automáticas.
+- Definir formatos ignorados.
+
+Não simular monitoramento quando a API não estiver disponível.
+
+# 6. GERENCIAMENTO DE ARQUIVOS
+
+Criar categorias independentes:
+
+- Música.
+- Vídeos.
+- Imagens.
+- Documentos.
+- Compactados.
+- Outros.
+
+Implementar:
+
+- Pesquisa.
+- Filtros.
+- Ordenação.
+- Visualização em lista.
+- Visualização em grade.
+- Seleção múltipla.
+- Organização.
+- Renomeação de metadados quando apropriado.
+- Remoção da biblioteca.
+- Prévia.
+- Exportação de metadados.
+- Histórico.
+
+Diferenciar claramente:
+
+- Importar.
+- Copiar.
+- Mover.
+- Remover da biblioteca.
+- Excluir o arquivo original.
+
+Nunca excluir o original sem autorização explícita e suporte técnico real.
+
+Nunca sobrescrever arquivos silenciosamente.
+
+Nunca executar arquivos recebidos.
+
+Nunca extrair arquivos compactados automaticamente.
+
+# 7. REPRODUTOR DE ÁUDIO AVANÇADO
+
+Desenvolver um motor de áudio real.
+
+Implementar:
+
+- Reproduzir.
+- Pausar.
+- Parar.
+- Próxima faixa.
+- Faixa anterior.
+- Seek.
+- Volume.
+- Mudo.
+- Shuffle.
+- Repeat One.
+- Repeat All.
+- Velocidade.
+- Fila dinâmica.
+- Reprodução contínua.
+- Retomar reprodução.
+- Atalhos.
+
+Formatos-alvo:
+
+MP3, AAC, M4A, OGG, OPUS, FLAC, ALAC, WAV, AIFF e WMA.
+
+Utilizar capacidades nativas e soluções de decodificação compatíveis.
+
+Não declarar compatibilidade universal sem testes.
+
+## 7.1 Equalizador
+
+Criar equalizador funcional com:
+
+- Bandas de frequência.
+- Ganho individual.
+- Pré-amplificação.
+- Bass Boost.
+- Treble.
+- Presets.
+- Presets personalizados.
+- Ativação e desativação.
+- Restauração.
+
+Presets:
+
+- Normal.
+- Clássico.
+- Pop.
+- Rock.
+- Metal.
+- Jazz.
+- Clássica.
+- Eletrônica.
+- Hip-Hop.
+- Acústico.
+- Bass Boost.
+- Vocal.
+- Personalizado.
+
+Utilizar Web Audio API quando disponível.
+
+Os controles devem modificar o áudio real, não apenas sua aparência.
+
+## 7.2 Visualizador
+
+Implementar:
+
+- Espectro.
+- Barras de frequência.
+- Waveform.
+- Visualizador circular.
+- Visualizador minimalista.
+
+A animação deverá responder ao sinal de áudio real.
+
+## 7.3 Informações técnicas
+
+Exibir, quando disponíveis:
+
+- Codec.
+- Formato.
+- Bitrate.
+- Sample rate.
+- Canais.
+- Duração.
+- Tamanho.
+- Metadados.
+- Capa incorporada.
+
+Nunca inventar informações.
+
+# 8. REPRODUTOR DE VÍDEO
+
+Implementar:
+
+- Reprodução.
+- Pausa.
+- Timeline.
+- Seek.
+- Volume.
+- Mudo.
+- Tela cheia.
+- Picture-in-Picture.
+- Velocidade.
+- Legendas.
+- Seleção de faixa de áudio quando suportada.
+- Proporção de tela.
+- Próximo vídeo.
+- Retomada.
+- Atalhos.
+
+Formatos-alvo:
+
+MP4, WEBM, MKV, AVI, MOV, WMV, M4V e FLV.
+
+A compatibilidade dependerá dos codecs, navegadores e plataformas.
+
+Utilizar FFmpeg/WebAssembly quando tecnicamente necessário e justificável.
+
+Não realizar transcodificação desnecessária.
+
+Preservar o arquivo original.
+
+## 8.1 Legendas
+
+Suportar:
+
+- SRT.
+- VTT.
+- ASS/SSA quando houver mecanismo de renderização compatível.
+
+Oferecer sincronização, seleção e personalização quando possível.
+
+# 9. BIBLIOTECA MULTIMÍDIA
+
+Criar biblioteca completa com:
+
+- Músicas.
+- Vídeos.
+- Álbuns.
+- Artistas.
+- Playlists.
+- Favoritos.
+- Recentes.
+- Histórico.
+- Coleções inteligentes.
+
+## 9.1 Músicas
+
+Apresentar capa, título, artista, álbum, duração, formato e metadados.
+
+## 9.2 Vídeos
+
+Apresentar miniatura, título, duração, tamanho, formato, resolução e progresso.
+
+## 9.3 Álbuns e artistas
+
+Agrupar conforme metadados reais.
+
+## 9.4 Favoritos
+
+Permitir favoritar e desfavoritar conteúdos.
+
+## 9.5 Coleções inteligentes
+
+Criar automaticamente:
+
+- Recentemente adicionados.
+- Mais reproduzidos.
+- Nunca reproduzidos.
+- Favoritos.
+- Álbuns sem capa.
+- Mídias não classificadas.
+
+Utilizar somente informações reais da biblioteca.
+
+# 10. PLAYLISTS
+
+Implementar:
+
+- Criar.
+- Renomear.
+- Excluir.
+- Adicionar faixas.
+- Remover faixas.
+- Reordenar.
+- Drag and drop.
+- Reproduzir playlist.
+- Shuffle.
+- Importar formatos compatíveis.
+- Exportar informações.
+
+Persistir todas as alterações.
+
+# 11. MEDIA HUB
+
+Criar painel de gerenciamento central contendo:
+
+- Área de importação.
+- Arrastar e soltar.
+- Categorias.
+- Lista de arquivos.
+- Informações de armazenamento.
+- Progresso.
+- Erros.
+- Duplicados.
+- Backup.
+- Exportação.
+
+A experiência deverá seguir a identidade visual da imagem.
+
+# 12. AUDIO LAB
+
+Criar uma área especializada em áudio contendo:
+
+- Equalizador.
+- Presets.
+- Visualizador.
+- Informações técnicas.
+- Controle de processamento.
+- Velocidade.
+- Efeitos disponíveis.
+- Estado do motor de áudio.
+
+Não incluir funcionalidades falsas.
+
+# 13. EXPERIÊNCIA MOBILE
+
+Desenvolver uma interface mobile própria, preservando a identidade visual da referência.
+
+Não simplesmente reduzir a interface desktop.
+
+Implementar:
+
+- Navegação inferior.
+- Biblioteca mobile.
+- Busca.
+- Player expandido.
+- Fila.
+- Equalizador.
+- Controles.
+- Gestos apropriados.
+- Menus contextuais.
+- Áreas de toque adequadas.
+
+O player mobile deverá reproduzir a composição da referência:
+
+- Arte principal.
+- Título.
+- Artista.
+- Barra de progresso.
+- Controles.
+- Fila de reprodução.
+- Navegação inferior.
+
+Implementar Media Session API quando suportada.
+
+Respeitar as limitações de execução em segundo plano de cada plataforma.
+
+# 14. PWA E FUNCIONAMENTO OFFLINE
+
+Implementar:
+
+- Manifest.
+- Service Worker.
+- Cache da aplicação.
+- Instalação.
+- Ícones.
+- Splash screen quando suportada.
+- Atualizações.
+- Indicador offline.
+- Persistência de preferências.
+
+O núcleo da aplicação deverá funcionar sem internet depois da instalação e do cache inicial.
+
+Não depender de APIs externas para reprodução local.
+
+# 15. ARQUITETURA E ARMAZENAMENTO
+
+Adotar arquitetura modular e local-first.
+
+Tecnologias conforme o ambiente:
+
+- IndexedDB.
+- OPFS.
+- Cache Storage.
+- File System Access API.
+- Web Audio API.
+- Media Session API.
+- Service Worker.
+- SQLite em eventual versão nativa.
+
+Separar:
+
+- Arquivos.
+- Metadados.
+- Playlists.
+- Histórico.
+- Preferências.
+- Temas.
+- Miniaturas.
+- Índices.
+- Estado de reprodução.
+
+Implementar persistência e recuperação de dados.
+
+Evitar armazenar arquivos grandes desnecessariamente em memória RAM.
+
+Controlar operações assíncronas e concorrência.
+
+# 16. SEGURANÇA E PRIVACIDADE
+
+Regras obrigatórias:
+
+- Não exigir conta.
+- Não enviar arquivos pessoais para servidores.
+- Não executar arquivos recebidos.
+- Não apagar arquivos automaticamente.
+- Não acessar diretórios sem permissão.
+- Não sobrescrever silenciosamente.
+- Não extrair arquivos sem autorização.
+- Não transmitir dados pessoais.
+- Não utilizar rastreamento invasivo.
+- Não inventar informações de armazenamento.
+
+Implementar tratamento de erros, permissões e recuperação.
+
+# 17. CONFIGURAÇÕES
+
+Organizar em:
+
+**Geral:** idioma, inicialização e preferências.
+
+**Aparência:** temas, densidade, animações e prévias.
+
+**Reprodução:** shuffle, repeat, velocidade e retomada.
+
+**Áudio:** equalizador, presets e visualização.
+
+**Vídeo:** legendas, tela e reprodução.
+
+**Biblioteca:** organização, classificação e metadados.
+
+**Armazenamento:** dados, exportação e recuperação.
+
+**Download Center:** modos de importação, pastas e notificações.
+
+**Privacidade:** histórico e dados locais.
+
+**Sobre:** versão, créditos e informações.
+
+# 18. ESTATÍSTICAS
+
+Criar painel com métricas reais:
+
+- Tempo total de reprodução.
+- Número de faixas.
+- Músicas mais reproduzidas.
+- Artistas mais ouvidos.
+- Álbuns.
+- Vídeos reproduzidos.
+- Histórico.
+- Arquivos importados.
+- Distribuição por categoria.
+
+Não fabricar dados.
+
+Utilizar estados vazios quando não houver atividade suficiente.
+
+# 19. DESEMPENHO E OTIMIZAÇÃO
+
+A aplicação deverá ser otimizada para:
+
+- Baixo consumo de RAM.
+- Inicialização rápida.
+- Renderização eficiente.
+- Grandes bibliotecas.
+- Arquivos grandes.
+- Listas extensas.
+- Operações assíncronas.
+- Carregamento progressivo.
+- Miniaturas sob demanda.
+- Lazy loading.
+- Virtualização de listas.
+- Cache inteligente.
+- Liberação de recursos de mídia.
+- Redução de re-renderizações.
+
+Não carregar todos os arquivos e miniaturas simultaneamente.
+
+Não decodificar mídia desnecessariamente.
+
+Não bloquear a interface durante importações.
+
+Exibir progresso e permitir cancelamento quando seguro.
+
+Implementar tratamento de falhas e recuperação.
+
+# 20. QUALIDADE DE INTERFACE
+
+Todos os componentes devem apresentar:
+
+- Estados normais.
+- Estados de hover.
+- Estados ativos.
+- Estados desabilitados.
+- Estados de carregamento.
+- Estados vazios.
+- Estados de erro.
+- Confirmações.
+- Feedback visual.
+
+Utilizar animações discretas e profissionais.
+
+Garantir legibilidade e contraste.
+
+Evitar excesso de efeitos.
+
+Evitar elementos decorativos que prejudiquem o uso.
+
+Não permitir que textos longos quebrem os painéis.
+
+# 21. PROCESSO OBRIGATÓRIO DE DESENVOLVIMENTO
+
+Não comece construindo funcionalidades aleatoriamente.
+
+Siga esta ordem:
+
+### FASE 1 — ANÁLISE
+
+- Examinar a imagem.
+- Ler todos os requisitos.
+- Examinar o projeto existente.
+- Identificar tecnologias.
+- Identificar limitações.
+- Planejar a arquitetura.
+- Mapear os componentes.
+
+### FASE 2 — RECONSTRUÇÃO VISUAL
+
+- Construir a sidebar.
+- Construir o cabeçalho.
+- Construir o banner.
+- Construir os painéis.
+- Construir a biblioteca.
+- Construir o player.
+- Construir o equalizador.
+- Construir as versões dos dois temas.
+- Construir a apresentação mobile.
+
+Nesta fase, a prioridade é a correspondência visual.
+
+### FASE 3 — FUNCIONALIDADE
+
+Implementar os motores de áudio e vídeo, biblioteca, playlists, Download Center, Media Hub, armazenamento e configurações.
+
+### FASE 4 — INTEGRAÇÃO
+
+Integrar todos os módulos.
+
+Garantir que os controles estejam conectados às funcionalidades reais.
+
+Garantir que a navegação não interrompa a reprodução.
+
+### FASE 5 — TESTES
+
+Testar:
+
+- Importação.
+- Reprodução.
+- Pausa.
+- Busca.
+- Playlists.
+- Favoritos.
+- Equalizador.
+- Temas.
+- Persistência.
+- Histórico.
+- Arquivos duplicados.
+- Arquivos incompatíveis.
+- Funcionamento offline.
+- Responsividade.
+- Recuperação após erros.
+
+### FASE 6 — COMPARAÇÃO VISUAL
+
+Capturar screenshots reais da aplicação.
+
+Comparar com a imagem original na mesma resolução.
+
+Verificar:
+
+- Geometria.
+- Espaçamentos.
+- Cores.
+- Tipografia.
+- Imagens.
+- Proporções.
+- Alinhamento.
+- Densidade.
+- Painéis.
+- Controles.
+
+Corrigir as diferenças encontradas.
+
+Repetir o processo.
+
+# 22. TESTES DE FIDELIDADE VISUAL
+
+Utilizar a imagem original como referência de comparação.
+
+Quando possível, criar comparações:
+
+- Lado a lado.
+- Sobreposição de imagens.
+- Diferença visual.
+- Comparação de regiões.
+- Medição de posições.
+- Comparação de cores.
+
+Priorizar a resolução original da referência.
+
+Não considerar o projeto aprovado apenas por parecer bonito.
+
+Aprovação visual exige evidências de comparação.
+
+A fidelidade deve ser maximizada sem comprometer acessibilidade, funcionalidade ou legibilidade.
+
+Não declarar correspondência de 100% sem medições e testes que sustentem essa afirmação.
+
+# 23. CRITÉRIOS DE ACEITAÇÃO
+
+O produto somente poderá ser considerado concluído quando:
+
+1. A estrutura visual estiver reconstruída.
+2. Os dois temas estiverem completos.
+3. A versão mobile estiver implementada.
+4. Os painéis principais estiverem presentes.
+5. A biblioteca funcionar.
+6. A reprodução de áudio funcionar.
+7. A reprodução de vídeo funcionar nos formatos efetivamente suportados.
+8. O equalizador processar áudio real.
+9. O Download Center receber arquivos.
+10. A classificação funcionar.
+11. Os duplicados forem identificados.
+12. O histórico persistir.
+13. Os dados forem armazenados localmente.
+14. A navegação funcionar.
+15. As configurações persistirem.
+16. Os erros forem tratados.
+17. A aplicação funcionar offline dentro dos limites da plataforma.
+18. Os recursos não suportados forem identificados honestamente.
+19. Os testes funcionais forem executados.
+20. As screenshots forem comparadas com a referência.
+
+# 24. REGRAS CONTRA FUNCIONALIDADES FALSAS
+
+É proibido:
+
+- Botões sem ação.
+- Equalizadores decorativos.
+- Players que não reproduzem arquivos.
+- Estatísticas inventadas.
+- Barras de progresso falsas.
+- Importações simuladas.
+- Armazenamento fictício.
+- Notificações falsas.
+- Pastas monitoradas sem monitoramento real.
+- Promessas de integração nativa sem implementação.
+
+Quando uma funcionalidade depender de suporte específico, implementar uma alternativa compatível e explicar a limitação.
+
+# 25. ENTREGA FINAL
+
+Entregar:
+
+- Projeto organizado.
+- Código completo.
+- Estrutura modular.
+- Arquivos de configuração.
+- Recursos visuais.
+- Componentes reutilizáveis.
+- Banco de dados local.
+- Manifest.
+- Service Worker.
+- Instruções de instalação.
+- Instruções de execução.
+- Instruções de compilação, quando aplicável.
+- Relatório de funcionalidades implementadas.
+- Relatório de funcionalidades parcialmente suportadas.
+- Relatório de testes.
+- Screenshots de comparação visual.
+
+Não entregar apenas uma imagem.
+
+Não entregar apenas uma página inicial.
+
+Não entregar somente um protótipo.
+
+Não remover recursos existentes sem justificativa.
+
+Se já existir um projeto, preservar sua estrutura e integrar as melhorias sem destruir funcionalidades anteriores.
+
+---
+
+# 26. ORDEM FINAL — PRIORIDADES INEGOCIÁVEIS
+
+As prioridades do desenvolvimento são:
+
+**PRIORIDADE 1 — FIDELIDADE VISUAL**
+
+A imagem define a aparência do NEXUS MEDIA. A interface deverá ser reconstruída com máxima precisão.
+
+**PRIORIDADE 2 — FUNCIONALIDADE REAL**
+
+Todos os controles devem executar ações verdadeiras.
+
+**PRIORIDADE 3 — EXPERIÊNCIA PREMIUM**
+
+A aplicação deverá ter qualidade visual e de utilização profissional.
+
+**PRIORIDADE 4 — PRIVACIDADE E CONFIABILIDADE**
+
+Os dados e arquivos deverão permanecer sob controle do usuário.
+
+**PRIORIDADE 5 — DESEMPENHO**
+
+A aplicação deverá funcionar de maneira eficiente em diferentes dispositivos.
+
+**PRIORIDADE 6 — EXPANSIBILIDADE**
+
+A arquitetura deverá permitir novas funcionalidades sem precisar reconstruir o sistema.
+
+## INSTRUÇÃO DEFINITIVA
+
+Não interprete a imagem livremente.
+
+Não substitua o design por sua própria criação.
+
+Não simplifique os painéis.
+
+Não entregue uma interface genérica.
+
+Não sacrifique a fidelidade visual para acelerar o desenvolvimento.
+
+Não simule funcionalidades.
+
+Analise, reconstrua, implemente, teste, compare e corrija.
+
+**A IMAGEM DEFINE COMO O NEXUS MEDIA DEVE PARECER. ESTE PROMPT DEFINE O QUE ELE DEVE FAZER.**
+
+O objetivo é transformar a referência visual em um aplicativo real, completo, sofisticado, funcional, privado e confiável.
+
+O resultado deverá preservar a identidade visual original com a máxima fidelidade tecnicamente possível e entregar uma experiência multimídia de nível profissional.
+# REGRA MÁXIMA — FIDELIDADE VISUAL ABSOLUTA À IMAGEM DE REFERÊNCIA
+
+## 1. PRIORIDADE VISUAL INEGOCIÁVEL
+
+A imagem de referência anexada é a FONTE DE VERDADE VISUAL do NEXUS MEDIA.
+
+O objetivo é desenvolver uma aplicação funcional cuja interface seja visualmente o mais fiel possível à imagem de referência, reproduzindo sua composição, distribuição dos elementos, proporções, hierarquia, identidade visual, cores, espaçamentos, painéis e atmosfera.
+
+**NÃO INTERPRETE A IMAGEM COMO UMA SIMPLES INSPIRAÇÃO. NÃO CRIE UMA INTERFACE ALTERNATIVA. NÃO SIMPLIFIQUE O DESIGN.**
+
+A interface implementada deve reproduzir a referência com fidelidade visual máxima, buscando correspondência pixel a pixel nas resoluções de referência.
+
+Nenhuma decisão estética pessoal do desenvolvedor ou da IA poderá substituir os elementos visuais apresentados na imagem.
+
+## 2. REPRODUÇÃO OBRIGATÓRIA DA COMPOSIÇÃO
+
+Reproduza fielmente todos os elementos visíveis na imagem:
+
+### Estrutura principal
+- Barra lateral esquerda estreita, com a marca NEXUS MEDIA no topo.
+- Navegação vertical com ícones, textos e indicadores de seleção.
+- Barra superior com pesquisa e controles.
+- Área central ampla com o banner principal.
+- Identidade visual NEXUS MEDIA em destaque.
+- Texto de apresentação e botão de acesso à biblioteca.
+- Cartões de categorias organizados horizontalmente.
+- Seção de recomendações com miniaturas.
+- Painel de reprodução em andamento no lado direito.
+- Painel de equalizador ao lado do reprodutor.
+- Painéis inferiores para Media Hub, biblioteca e configurações.
+- Reprodutor móvel apresentado na composição de referência.
+- Barra ou controles de reprodução conforme a imagem.
+
+### Proporções e posicionamento
+Reproduza cuidadosamente:
+- Largura da sidebar.
+- Altura da barra superior.
+- Proporção do banner principal.
+- Tamanho e posição dos painéis laterais.
+- Espaçamento entre os módulos.
+- Altura dos cartões.
+- Distribuição das colunas.
+- Alinhamento dos títulos.
+- Margens internas.
+- Bordas e divisórias.
+- Raios dos cantos.
+- Densidade visual da interface.
+
+Não substitua o layout de múltiplos painéis por uma página convencional com cartões grandes.
+
+Não transforme a interface em um dashboard administrativo.
+
+Não altere a hierarquia visual original.
+
+## 3. FIDELIDADE DO TEMA DARK ROMANCE
+
+A versão Dark Romance deve reproduzir a parte superior da referência.
+
+Características obrigatórias:
+- Fundo predominantemente preto.
+- Painéis em carvão e preto profundo.
+- Detalhes em vermelho escuro e vinho.
+- Destaques em vermelho intenso.
+- Bordas discretas.
+- Elementos de interface com aparência cinematográfica.
+- Imagens góticas e românticas.
+- Rosas vermelhas e atmosfera dramática.
+- Tipografia elegante e sofisticada.
+- Textos claros com contraste adequado.
+- Equalizador com controles vermelhos.
+- Indicadores de reprodução vermelhos.
+- Sombras discretas e profundidade visual.
+
+Paleta de referência:
+- #0D0D0D
+- #191919
+- #B00020
+- #650000
+- #FF0033
+- #E8E0E0
+- #A99A9A
+
+Não utilize cores aleatórias nem transforme o vermelho em neon exagerado.
+
+## 4. FIDELIDADE DO TEMA JOHAN LIEBERT
+
+A versão Johan Liebert deve reproduzir a parte inferior da referência.
+
+Características obrigatórias:
+- Fundo bege e marfim.
+- Painéis em tons de creme.
+- Tipografia preta sofisticada.
+- Detalhes dourados discretos.
+- Imagens com tratamento visual clássico.
+- Atmosfera editorial e minimalista.
+- Elementos decorativos inspirados em xadrez.
+- Sombras suaves.
+- Bordas claras.
+- Cartões elegantes.
+- Espaçamento equilibrado.
+- Aparência clássica, refinada e misteriosa.
+
+Paleta de referência:
+- #EAE6DC
+- #F5F2EB
+- #171717
+- #777777
+- #A89570
+
+Não transforme esse tema em uma interface branca genérica.
+
+## 5. ARTES E IMAGENS — NÃO UTILIZAR SUBSTITUTOS GENÉRICOS
+
+As imagens são parte fundamental da identidade visual.
+
+A IA deverá:
+- Utilizar as imagens de referência fornecidas.
+- Preservar a composição visual das artes.
+- Selecionar imagens de alta qualidade e proporções adequadas.
+- Criar artes originais quando necessário para completar áreas não fornecidas.
+- Manter coerência estética entre banners, miniaturas e capas.
+- Respeitar o posicionamento e o corte das imagens da referência.
+
+Não utilizar:
+- Blocos coloridos como substitutos de imagens.
+- Emojis no lugar de ilustrações.
+- Ícones gigantes para preencher áreas.
+- Imagens aleatórias sem coerência estética.
+- Placeholders permanentes.
+- Banners genéricos de dashboard.
+
+Se uma imagem específica não estiver disponível, crie uma substituição visual coerente com a referência, sem alterar o layout.
+
+## 6. INTERFACE FUNCIONAL SEM ALTERAÇÃO DO DESIGN
+
+A fidelidade visual não significa criar uma imagem estática.
+
+Todos os elementos deverão ser componentes reais e funcionais.
+
+Exemplos:
+- Os botões devem executar ações.
+- A pesquisa deve pesquisar a biblioteca.
+- Os cartões devem abrir suas respectivas seções.
+- O reprodutor deve controlar áudio real.
+- O equalizador deve processar o sinal de áudio.
+- A fila deve permitir adicionar, remover e reorganizar músicas.
+- Os controles de reprodução devem funcionar.
+- O Media Hub deve importar arquivos.
+- As configurações devem salvar preferências.
+- Os temas devem alternar sem perder o estado da reprodução.
+
+**REGRA:** implementar funcionalidades não autoriza modificar a composição visual da referência.
+
+Se uma funcionalidade não couber em uma área visível, utilize uma janela, painel expansível, menu contextual ou tela secundária coerente com o sistema visual existente.
+
+Não invente novos painéis permanentes que descaracterizem a imagem.
+
+## 7. RESPONSIVIDADE SEM DESCARACTERIZAÇÃO
+
+A resolução desktop da imagem de referência será o padrão visual principal.
+
+A aplicação deverá reproduzir primeiro a composição desktop com máxima fidelidade.
+
+Depois, deverá adaptar a interface para:
+- Monitores grandes.
+- Notebooks.
+- Tablets.
+- Celulares Android.
+- iPhones.
+
+Em telas menores, adapte os painéis por meio de recolhimento, abas, navegação e janelas apropriadas.
+
+Não comprima todos os painéis até ficarem ilegíveis.
+
+No celular, preserve a identidade visual, as cores, a tipografia, a hierarquia e a experiência do reprodutor apresentada na referência.
+
+## 8. PROCESSO OBRIGATÓRIO DE COMPARAÇÃO VISUAL
+
+O desenvolvimento deverá seguir um ciclo de comparação:
+
+1. Analisar detalhadamente a imagem de referência.
+2. Identificar todos os elementos e suas posições.
+3. Construir a estrutura visual.
+4. Executar a aplicação.
+5. Capturar uma screenshot na mesma resolução da referência.
+6. Comparar a implementação com a imagem original.
+7. Identificar diferenças de tamanho, posição, cores, tipografia, imagens e espaçamento.
+8. Corrigir as diferenças.
+9. Repetir o processo até alcançar a maior fidelidade visual possível.
+
+A IA não poderá considerar a interface concluída apenas porque ela está bonita ou funcional.
+
+Ela deverá verificar se a interface realmente corresponde à referência.
+
+## 9. CRITÉRIOS DE ACEITAÇÃO VISUAL
+
+A interface só poderá ser considerada visualmente aprovada quando:
+
+- A estrutura principal corresponder à imagem.
+- A sidebar estiver posicionada e dimensionada corretamente.
+- O banner principal reproduzir a composição da referência.
+- Os painéis laterais estiverem nas posições correspondentes.
+- Os módulos inferiores tiverem proporções equivalentes.
+- A tipografia e as cores respeitarem os dois temas.
+- As imagens mantiverem a identidade visual.
+- A densidade de informação for semelhante.
+- Não houver componentes genéricos substituindo elementos da referência.
+- A interface continuar funcional.
+
+Não declarar fidelidade visual comprovada sem realizar comparação por screenshots.
+
+## 10. PROIBIÇÕES ABSOLUTAS
+
+É proibido:
+- Criar um layout próprio baseado apenas na ideia da imagem.
+- Mudar a disposição dos painéis sem necessidade técnica real.
+- Remover elementos visuais presentes na referência.
+- Substituir a interface por um dashboard genérico.
+- Simplificar a composição para facilitar a programação.
+- Usar placeholders como resultado final.
+- Alterar a identidade visual dos temas.
+- Ignorar a proporção original dos elementos.
+- Entregar somente uma imagem estática.
+- Declarar que está 100% fiel sem verificar.
+
+## 11. REGRA FINAL
+
+**A IMAGEM DE REFERÊNCIA DEFINE COMO O NEXUS MEDIA DEVE PARECER. O PROMPT DEFINE O QUE O NEXUS MEDIA DEVE FAZER.**
+
+As funcionalidades deverão ser construídas dentro do design definido pela imagem.
+
+Não redesenhe a referência. Não crie uma interpretação alternativa. Não escolha outro estilo.
+
+O objetivo é transformar a interface apresentada na imagem em um produto real, funcional, responsivo, sofisticado e tecnicamente confiável, preservando sua identidade visual com a máxima fidelidade possível.

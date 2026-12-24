@@ -1,0 +1,56 @@
+name: Build NEXUS MEDIA iOS IPA (Unsigned)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-ios:
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies & build web bundle
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Generate Capacitor iOS project & apply native patch
+        run: |
+          npm install --no-save --legacy-peer-deps @capacitor/core@^7 @capacitor/cli@^7 @capacitor/ios@^7
+          npx cap add ios
+          node scripts/patch-ios-native.mjs
+          npx cap sync ios
+
+      - name: Build unsigned iOS Release app with xcodebuild
+        working-directory: ios/App
+        run: |
+          xcodebuild \
+            -workspace App.xcworkspace \
+            -scheme App \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            build
+
+      - name: Package unsigned .ipa
+        run: |
+          mkdir -p Payload
+          cp -r ios/App/build/Build/Products/Release-iphoneos/App.app Payload/App.app
+          zip -qr NEXUS-MEDIA-unsigned.ipa Payload
+
+      - name: Upload NEXUS MEDIA iOS IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-media-ios-ipa
+          path: NEXUS-MEDIA-unsigned.ipa

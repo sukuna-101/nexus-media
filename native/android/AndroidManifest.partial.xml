@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Merge these permissions, services, and receivers into android/app/src/main/AndroidManifest.xml after `npx cap add android` -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Android 13+ (API 33+) scoped media permissions (no MANAGE_EXTERNAL_STORAGE required) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Android 12 and lower compatibility -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <!-- Foreground audio playback notification & media session service -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <!-- Optional: floating synchronized lyrics overlay over other apps -->
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <!-- Optional: only needed if user triggers Set As Ringtone -->
+    <uses-permission android:name="android.permission.WRITE_SETTINGS" />
+
+    <application>
+        <!-- Register NexusMediaStorePlugin, NexusPlaybackPlugin, and NexusOverlayPlugin inside MainActivity -->
+
+        <service
+            android:name="app.nexusmedia.plugins.NexusPlaybackForegroundService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+
+        <service
+            android:name="app.nexusmedia.plugins.NexusFloatingLyricsService"
+            android:enabled="true"
+            android:exported="false" />
+
+        <receiver
+            android:name="app.nexusmedia.widgets.NexusPlayerWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/nexus_player_widget_info" />
+        </receiver>
+    </application>
+</manifest>

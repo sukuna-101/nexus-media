@@ -1,0 +1,1119 @@
+# PROJETO: NEXUS MEDIA — REFORMULAÇÃO COMPLETA DA INTERFACE, EXPERIÊNCIA, FUNCIONALIDADES E ARQUITETURA
+
+Você será o engenheiro de software sênior, arquiteto de sistemas, especialista em desenvolvimento de aplicativos multimídia, UX/UI Designer e especialista em otimização de desempenho responsável por transformar o projeto existente **NEXUS MEDIA** em um aplicativo multimídia profissional, completo, moderno, estável e visualmente refinado.
+
+Sua missão é reformular profundamente o aplicativo existente, utilizando o vídeo de referência fornecido como principal referência de interface, navegação, organização e experiência de utilização.
+
+**ATENÇÃO: NÃO CRIE OUTRO APLICATIVO DO ZERO.** Trabalhe sobre o projeto NEXUS MEDIA existente. Analise todos os arquivos, componentes, serviços, contextos, rotas, dependências e funcionalidades antes de começar. Preserve o que já funciona, corrija o que está incompleto e evolua a arquitetura sem destruir funcionalidades existentes.
+
+O objetivo é que o NEXUS MEDIA tenha uma experiência de utilização muito próxima da apresentada no vídeo, mas com identidade visual própria, recursos adicionais e todas as funcionalidades previstas neste documento.
+
+---
+
+# 1. OBJETIVO PRINCIPAL
+
+Transformar o NEXUS MEDIA em um centro multimídia completo, com foco especial em reprodução de músicas, organização automática da biblioteca, vídeos, arquivos, playlists, gerenciamento de mídia, ferramentas e personalização.
+
+O aplicativo deverá combinar:
+
+- A interface e a experiência de navegação apresentadas no vídeo.
+- A identidade visual própria do NEXUS MEDIA.
+- Reprodução de áudio confiável e de alta qualidade.
+- Importação automática e inteligente de músicas.
+- Biblioteca organizada automaticamente.
+- Playlists, favoritos, álbuns, artistas e gêneros.
+- Reprodução em segundo plano, quando suportada pela plataforma.
+- Equalizador, efeitos e visualizador de áudio.
+- Letras de músicas.
+- Reprodução e gerenciamento de vídeos.
+- Conversão de arquivos.
+- Galeria e gerenciamento de documentos.
+- Transferência de arquivos entre dispositivos.
+- Análise e organização inteligente da biblioteca.
+- Compatibilidade com computadores e dispositivos móveis.
+- Desempenho, estabilidade, segurança e facilidade de utilização.
+
+Não basta criar uma interface bonita. Todas as funcionalidades devem funcionar de verdade.
+
+---
+
+# 2. REFERÊNCIA VISUAL: REPRODUZIR A EXPERIÊNCIA DO VÍDEO
+
+Utilize o vídeo fornecido como referência visual e funcional obrigatória.
+
+Não faça uma interpretação superficial. Observe cuidadosamente a organização dos elementos, hierarquia visual, espaçamento, navegação, telas, listas, mini player, tela de reprodução, menus, configurações e comportamento dos componentes.
+
+A intenção é que uma pessoa que conheça o aplicativo do vídeo reconheça imediatamente a mesma lógica de navegação e organização ao utilizar o NEXUS MEDIA.
+
+Não copie marcas, logotipos, nomes comerciais, imagens protegidas ou elementos de identidade visual de terceiros. Reproduza a estrutura, os padrões de interação e a experiência visual, utilizando a identidade NEXUS.
+
+## 2.1. Tela inicial e navegação principal
+
+Implemente uma navegação inspirada na organização apresentada no vídeo.
+
+Na área principal de música, utilize abas superiores:
+
+- Para você.
+- Faixas.
+- Playlists.
+- Pastas.
+- Álbuns.
+- Artistas.
+- Gêneros.
+
+Essas categorias devem funcionar de verdade, com conteúdo correspondente à biblioteca do usuário.
+
+No desktop, adapte a navegação para aproveitar a largura disponível, sem perder a organização visual do aplicativo de referência.
+
+No celular, priorize navegação confortável, abas acessíveis, elementos grandes o suficiente para toque e comportamento semelhante ao apresentado no vídeo.
+
+## 2.2. Página "Para você"
+
+Essa será a página inicial da experiência musical.
+
+Ela deve apresentar:
+
+- Músicas reproduzidas recentemente.
+- Playlists acessadas recentemente.
+- Músicas favoritas.
+- Playlists criadas pelo usuário.
+- Músicas adicionadas recentemente.
+- Músicas mais reproduzidas.
+- Músicas nunca reproduzidas.
+- Sugestões baseadas na biblioteca local.
+- Álbuns e artistas mais acessados.
+- Atalhos para continuar reproduzindo de onde o usuário parou.
+
+Crie blocos visuais semelhantes aos do vídeo, com capas, miniaturas, títulos, informações e botões de reprodução.
+
+A página deve ser dinâmica. Se o usuário não tiver músicas suficientes para preencher uma seção, ela deve ser ocultada ou substituída por uma orientação útil para importar músicas.
+
+Não invente conteúdo musical para preencher a interface.
+
+## 2.3. Página "Faixas"
+
+Apresente todas as músicas importadas em uma lista organizada.
+
+Cada música deverá mostrar, quando disponíveis:
+
+- Capa.
+- Nome.
+- Artista.
+- Álbum.
+- Duração.
+- Formato.
+- Informações adicionais.
+
+Disponibilize:
+
+- Reprodução ao tocar na música.
+- Menu de opções.
+- Adicionar aos favoritos.
+- Adicionar a uma playlist.
+- Remover da biblioteca.
+- Ver informações do arquivo.
+- Compartilhar ou exportar quando permitido.
+- Ordenar por nome, artista, álbum, duração, data de adição e reprodução recente.
+- Pesquisar músicas.
+- Selecionar múltiplas músicas.
+
+A lista deve atualizar automaticamente sempre que novas músicas forem importadas.
+
+## 2.4. Página "Playlists"
+
+Crie uma área completa para playlists.
+
+Inclua:
+
+- Minhas playlists.
+- Favoritas.
+- Mais reproduzidas.
+- Adicionadas recentemente.
+- Playlists personalizadas.
+- Criação de playlists.
+- Edição de nome e capa.
+- Reordenação de músicas.
+- Remoção de faixas.
+- Reprodução aleatória.
+- Reprodução em sequência.
+- Adição de várias músicas de uma vez.
+
+Ao criar uma playlist, abra uma interface clara e simples, semelhante ao fluxo apresentado no vídeo.
+
+Permita selecionar músicas existentes na biblioteca sem precisar importá-las novamente.
+
+As playlists devem continuar existindo após fechar e abrir o aplicativo.
+
+## 2.5. Página "Pastas"
+
+Mostre as pastas de origem das músicas, quando a plataforma permitir identificar essa informação.
+
+Permita:
+
+- Visualizar pastas.
+- Consultar músicas de cada pasta.
+- Importar pastas.
+- Atualizar a biblioteca.
+- Identificar arquivos duplicados.
+- Exibir quantidade de músicas.
+- Consultar última verificação.
+- Remover músicas da biblioteca sem apagar o arquivo original.
+
+Não apresente uma pasta como monitorada permanentemente se o aplicativo não tiver uma autorização e mecanismo real de monitoramento.
+
+## 2.6. Álbuns, artistas e gêneros
+
+Implemente páginas específicas para:
+
+**Álbuns:** capas, nome, artista, quantidade de músicas e duração total.
+
+**Artistas:** imagem, nome e músicas associadas.
+
+**Gêneros:** agrupamento por metadados disponíveis.
+
+Ao selecionar qualquer item, abra sua página detalhada com as músicas correspondentes.
+
+Se uma música não possuir metadados, permita edição manual.
+
+## 2.7. Mini player fixo
+
+Implemente um mini player persistente, seguindo a experiência do vídeo.
+
+Ele deverá permanecer acessível enquanto o usuário navega pelas diferentes áreas do aplicativo.
+
+Exibir:
+
+- Capa.
+- Nome da música.
+- Artista.
+- Botão de reproduzir ou pausar.
+- Indicador de progresso.
+- Atalho para abrir o player completo.
+- Acesso à fila de reprodução.
+
+O mini player não pode desaparecer ao trocar de aba, abrir configurações ou navegar pela biblioteca.
+
+## 2.8. Player expandido
+
+Recrie a experiência da tela de reprodução apresentada no vídeo.
+
+A tela deverá conter:
+
+- Capa grande e bem apresentada.
+- Nome da música.
+- Nome do artista.
+- Álbum.
+- Barra de progresso.
+- Tempo atual e duração total.
+- Reprodução e pausa.
+- Música anterior e próxima.
+- Reprodução aleatória.
+- Repetição.
+- Favoritar.
+- Fila de reprodução.
+- Letras.
+- Equalizador.
+- Temporizador de desligamento.
+- Controle de velocidade, quando aplicável.
+- Opções adicionais.
+
+A capa deve ser apresentada de forma elegante, com animações suaves e fundo visual adaptável à arte da música.
+
+Crie uma interface visual refinada, sem exagerar em efeitos que prejudiquem o desempenho.
+
+---
+
+# 3. CORREÇÃO PRIORITÁRIA: IMPORTAÇÃO AUTOMÁTICA DE MÚSICAS
+
+Este é um dos problemas mais importantes que devem ser corrigidos.
+
+Atualmente, o fluxo de utilização é ruim: o usuário precisa baixar uma música e depois adicioná-la manualmente à biblioteca.
+
+**Esse comportamento deve ser eliminado quando se trata de arquivos locais que o usuário seleciona ou importa.**
+
+A biblioteca deve ser atualizada automaticamente.
+
+## 3.1. Novo comportamento de importação
+
+Implemente um fluxo de importação simples:
+
+1. O usuário seleciona uma música, várias músicas ou uma pasta.
+2. O aplicativo verifica os arquivos selecionados.
+3. Valida se são formatos suportados.
+4. Lê os metadados disponíveis.
+5. Identifica nome, artista, álbum, duração e capa.
+6. Calcula identificadores para evitar duplicatas.
+7. Registra os arquivos no armazenamento da biblioteca.
+8. Atualiza imediatamente as listas, playlists e categorias.
+9. Exibe uma confirmação de importação.
+10. Permite reproduzir as músicas imediatamente.
+
+**Não exija uma segunda etapa de "Adicionar à biblioteca" depois de uma importação bem-sucedida.**
+
+O processo deve ser automático.
+
+## 3.2. Diferenciar importação, download e armazenamento
+
+Organize corretamente esses três conceitos:
+
+**Importar:** adicionar um arquivo local selecionado pelo usuário à biblioteca do NEXUS MEDIA.
+
+**Baixar:** obter um arquivo de uma fonte autorizada e salvá-lo no dispositivo, quando houver suporte e permissão.
+
+**Adicionar à biblioteca:** registrar uma música que já está disponível no armazenamento do aplicativo ou em uma origem autorizada.
+
+Uma música importada deve ser registrada automaticamente na biblioteca.
+
+O download não pode ser obrigatório para reproduzir arquivos que já estejam disponíveis localmente.
+
+Não implemente downloads de serviços de streaming ou plataformas de terceiros sem autorização. Trabalhe com arquivos locais, fontes permitidas e integrações oficialmente suportadas.
+
+## 3.3. Importação múltipla
+
+Permita selecionar:
+
+- Uma música.
+- Várias músicas.
+- Uma pasta inteira.
+- Arquivos de diferentes pastas, quando suportado.
+- Arquivos arrastados para dentro do aplicativo no desktop.
+
+Apresente progresso da importação.
+
+Exiba:
+
+- Quantidade encontrada.
+- Quantidade importada.
+- Quantidade ignorada.
+- Arquivos inválidos.
+- Duplicatas.
+- Falhas.
+
+Uma falha em um arquivo não pode cancelar toda a importação.
+
+## 3.4. Importação de pastas
+
+A implementação atual possui um limite de 1.500 arquivos na varredura recursiva.
+
+Não permita que esse limite seja atingido silenciosamente.
+
+Implemente:
+
+- Contagem de arquivos encontrados.
+- Indicação clara quando o limite for atingido.
+- Continuação por lotes.
+- Progresso real.
+- Tratamento de arquivos inacessíveis.
+- Cancelamento.
+- Recuperação de uma varredura interrompida.
+- Resumo da operação.
+
+Se houver suporte real a monitoramento de diretórios, implemente-o.
+
+Caso a plataforma não permita monitoramento contínuo, utilize uma estratégia honesta de atualização:
+
+- Revalidar pastas autorizadas ao abrir o aplicativo.
+- Revalidar ao retornar ao aplicativo.
+- Oferecer botão de atualizar.
+- Preservar as informações das pastas.
+- Informar quando uma autorização precisar ser renovada.
+
+Não apresente apenas um botão de ativação de importação automática se não existir um mecanismo funcional por trás dele.
+
+## 3.5. Identificação de duplicatas
+
+Use identificadores confiáveis para detectar músicas repetidas.
+
+Considere:
+
+- Hash SHA-256.
+- Tamanho.
+- Nome.
+- Duração.
+- Metadados.
+
+Não confie apenas no nome do arquivo.
+
+Se encontrar duplicatas, permita:
+
+- Ignorar.
+- Substituir o registro.
+- Manter ambas quando forem arquivos realmente diferentes.
+
+Nunca apague o arquivo original automaticamente.
+
+## 3.6. Persistência da biblioteca
+
+A biblioteca deve continuar funcionando após:
+
+- Fechar o aplicativo.
+- Reiniciar o computador.
+- Atualizar a página.
+- Atualizar a versão do aplicativo.
+- Perder temporariamente uma autorização de pasta.
+
+Utilize armazenamento persistente apropriado.
+
+Não guarde arquivos grandes inteiros em localStorage.
+
+Utilize IndexedDB ou armazenamento específico da plataforma, conforme necessário.
+
+Preserve a diferença entre o arquivo original, o registro da música e a localização de armazenamento.
+
+---
+
+# 4. MOTOR DE ÁUDIO E REPRODUÇÃO
+
+Revise completamente o motor de áudio.
+
+A reprodução deve ser confiável, sem travamentos, cortes inesperados, mudanças incorretas de faixa ou perda de estado.
+
+## 4.1. Reprodução contínua
+
+Corrija todos os problemas relacionados a:
+
+- Avançar para a próxima música.
+- Voltar para a anterior.
+- Pausar e continuar.
+- Reproduzir uma música selecionada.
+- Reproduzir uma playlist.
+- Reproduzir uma pasta.
+- Reprodução aleatória.
+- Repetição de uma música.
+- Repetição de uma playlist.
+- Fila de reprodução.
+- Restauração da última sessão.
+
+A troca de música não pode gerar estados inconsistentes.
+
+## 4.2. Crossfade verdadeiro
+
+O sistema atual possui fade-in e fade-out usando um único elemento de áudio.
+
+Isso não representa um crossfade verdadeiro entre duas músicas.
+
+Implemente crossfade real utilizando duas fontes de reprodução independentes ou uma arquitetura equivalente com Web Audio API.
+
+A música seguinte deve começar antes de a atual terminar.
+
+Durante a transição:
+
+- O volume da música atual diminui gradualmente.
+- O volume da próxima aumenta gradualmente.
+- As duas se sobrepõem durante o período configurado.
+- A transição deve ser suave.
+- Não deve haver silêncio artificial.
+- Não deve haver picos de volume.
+- Não deve haver interrupção abrupta.
+
+Permita configurar a duração do crossfade e desativá-lo completamente.
+
+Trate corretamente arquivos curtos, erros de decodificação, troca manual de faixa e cancelamento de transição.
+
+## 4.3. Equalizador
+
+Implemente um equalizador funcional com:
+
+- Bandas de frequência.
+- Pré-amplificação.
+- Presets.
+- Personalização.
+- Salvar configurações.
+- Restaurar padrões.
+
+Inclua presets como:
+
+- Normal.
+- Rock.
+- Pop.
+- Clássico.
+- Jazz.
+- Eletrônica.
+- Bass Boost.
+- Vocal.
+- Personalizado.
+
+Os controles devem alterar realmente o processamento do áudio.
+
+## 4.4. Visualizador
+
+Implemente visualizações de áudio com diferentes estilos:
+
+- Barras.
+- Ondas.
+- Espectro.
+- Círculos.
+- Partículas.
+- Visualização minimalista.
+
+Use processamento eficiente e limite a atualização gráfica quando a tela estiver oculta.
+
+## 4.5. Letras
+
+Implemente um painel de letras com:
+
+- Letras sincronizadas, quando disponíveis.
+- Letras não sincronizadas.
+- Rolagem automática.
+- Destaque da linha atual.
+- Ajuste de tamanho.
+- Pesquisa de letras por fontes permitidas.
+- Edição manual.
+- Associação da letra à música.
+
+Não invente letras quando não houver fonte disponível.
+
+## 4.6. Reprodução em segundo plano
+
+Implemente os recursos possíveis em cada plataforma:
+
+- Media Session API.
+- Controles de reprodução do sistema.
+- Informações da música.
+- Capa.
+- Play e pause.
+- Próxima e anterior.
+- Controles de mídia do teclado, quando suportados.
+
+No Android e iOS, utilize integrações nativas quando realmente disponíveis.
+
+Não prometa reprodução em segundo plano em plataformas que não ofereçam suporte adequado.
+
+---
+
+# 5. BIBLIOTECA INTELIGENTE
+
+Transforme a biblioteca em um sistema completo de organização.
+
+Implemente:
+
+- Pesquisa instantânea.
+- Filtros.
+- Ordenação.
+- Seleção múltipla.
+- Favoritos.
+- Histórico.
+- Reproduzidas recentemente.
+- Mais reproduzidas.
+- Nunca reproduzidas.
+- Adicionadas recentemente.
+- Duplicatas.
+- Arquivos sem metadados.
+- Álbuns.
+- Artistas.
+- Gêneros.
+- Pastas.
+- Playlists.
+
+A biblioteca precisa ser atualizada automaticamente quando uma música for importada, removida ou modificada.
+
+Utilize atualizações eficientes para não renderizar toda a aplicação a cada mudança.
+
+Permita editar metadados sem modificar o arquivo original, a menos que o usuário escolha explicitamente gravar as alterações no arquivo.
+
+---
+
+# 6. CONVERSOR DE MÍDIA
+
+O conversor atual trabalha principalmente com WAV para áudio e conversões de imagens usando Canvas.
+
+Expanda e corrija esse sistema.
+
+## Áudio
+
+Implemente uma arquitetura que permita conversão para formatos realmente suportados.
+
+Avalie a utilização de FFmpeg em WebAssembly, processamento em Worker ou integração nativa.
+
+Considere:
+
+- MP3.
+- WAV.
+- FLAC.
+- OGG.
+- AAC.
+- M4A.
+
+Não apresente formatos como suportados se não houver um codificador real disponível.
+
+O processamento de arquivos grandes não deve carregar desnecessariamente todos os dados na memória.
+
+Implemente limites, progresso, cancelamento e tratamento de erros.
+
+## Vídeo
+
+Implemente conversão de vídeo quando a plataforma e os codecs permitirem.
+
+Considere:
+
+- MP4.
+- WebM.
+- MOV.
+- MKV, quando houver suporte.
+
+Permita configurar resolução, qualidade e formato.
+
+## Imagens
+
+Amplie a conversão de imagens para:
+
+- PNG.
+- JPEG.
+- WebP.
+
+Inclua redimensionamento, rotação e qualidade.
+
+Preserve transparência quando o formato permitir.
+
+Informe quando metadados, EXIF ou animações não puderem ser preservados.
+
+Nunca substitua o arquivo original sem confirmação.
+
+---
+
+# 7. GALERIA, DOCUMENTOS E GERENCIADOR DE ARQUIVOS
+
+Aprimore os módulos existentes.
+
+## Galeria
+
+- Visualização em grade.
+- Visualização individual.
+- Pesquisa.
+- Filtros.
+- Ordenação.
+- Favoritos.
+- Informações da imagem.
+- Compartilhamento.
+- Seleção múltipla.
+- Organização por pastas.
+
+## Documentos
+
+- Listagem.
+- Pesquisa.
+- Filtros por formato.
+- Visualização quando suportada.
+- Informações do arquivo.
+- Organização.
+- Compartilhamento.
+- Importação.
+
+## Gerenciador de arquivos
+
+Crie uma experiência consistente para visualizar e organizar os arquivos importados.
+
+Não confunda remover um registro da biblioteca com excluir o arquivo original.
+
+A exclusão física precisa de confirmação explícita.
+
+---
+
+# 8. TRANSFERÊNCIA ENTRE DISPOSITIVOS — SEGURANÇA PRIORITÁRIA
+
+Revise profundamente o módulo de transferência pela rede local.
+
+A implementação atual possui riscos que precisam ser corrigidos:
+
+- PIN de seis dígitos.
+- Download e consulta de sessão protegidos principalmente pelo PIN.
+- Upload também utiliza PIN como credencial.
+- Limitação de tentativas insuficiente para todas as rotas sensíveis.
+- Arquivos mantidos em memória.
+- Servidor acessível pela rede em 0.0.0.0:3000.
+- Sessões temporárias.
+- Ausência de TLS.
+
+Implemente uma arquitetura segura.
+
+Requisitos:
+
+1. Tokens de sessão aleatórios e fortes.
+2. Autorização específica para cada dispositivo.
+3. Controle de acesso separado para upload e download.
+4. Rate limiting em criação de sessão, upload, download e consultas.
+5. Proteção contra tentativas de adivinhação de PIN.
+6. Expiração de credenciais.
+7. Limites de tamanho e quantidade.
+8. Limites de armazenamento total.
+9. Controle de concorrência.
+10. Validação de arquivos.
+11. Proteção contra nomes de arquivo maliciosos.
+12. Integridade por hash.
+13. Cancelamento de transferência.
+14. Progresso real.
+15. Limpeza de arquivos temporários.
+16. Tratamento de desconexão.
+17. Mensagens de erro seguras.
+
+Não armazene grandes transferências indefinidamente em RAM.
+
+Avalie armazenamento temporário em disco com limpeza automática.
+
+Defina claramente o modelo de segurança da rede local e não exponha a transferência à internet sem proteção adequada.
+
+O PIN pode ser uma camada adicional, mas não deve ser a única proteção.
+
+---
+
+# 9. INTEGRAÇÃO REAL COM ANDROID E IOS
+
+O código atual possui abstrações AndroidFileProvider e IOSFileProvider, mas isso não significa que as integrações nativas estejam completas.
+
+O provedor Android ainda utiliza o seletor HTML em vez de uma implementação real do fluxo nativo de documentos.
+
+O provedor iOS também depende do seletor HTML.
+
+Não apresente essas abstrações como integração nativa concluída.
+
+Se a meta for oferecer experiência nativa, implemente os projetos e dependências necessários, utilizando Capacitor ou outra tecnologia adequada.
+
+## Android
+
+Avalie:
+
+- Storage Access Framework.
+- Document Picker.
+- MediaStore.
+- Compartilhamento nativo.
+- Reprodução em segundo plano.
+- Controles de mídia.
+- Notificações de reprodução.
+- Permissões corretas.
+- Persistência de permissões de arquivos.
+
+## iOS
+
+Avalie:
+
+- Document Picker.
+- File Provider.
+- Compartilhamento nativo.
+- Reprodução em segundo plano.
+- Controles de mídia.
+- Permissões.
+- Persistência de acesso aos arquivos.
+
+Implemente apenas recursos realmente suportados.
+
+Não simule APIs nativas no navegador.
+
+---
+
+# 10. DESEMPENHO E ARQUITETURA
+
+O projeto possui um NexusContext muito grande, com aproximadamente 2.433 linhas.
+
+Essa concentração de responsabilidades dificulta manutenção e aumenta o risco de erros.
+
+Faça uma refatoração gradual.
+
+Separe responsabilidades em módulos e hooks especializados:
+
+- AudioPlayerService.
+- PlaylistService.
+- LibraryService.
+- ImportService.
+- MetadataService.
+- FileStorageService.
+- TransferService.
+- ConverterService.
+- LyricsService.
+- AnalyticsService.
+- PlaybackQueueService.
+- SettingsService.
+
+Organize estados por responsabilidade.
+
+Evite que alterações pequenas no player renderizem toda a aplicação.
+
+Implemente:
+
+- Lazy loading.
+- Code splitting.
+- Memoização quando necessária.
+- Virtualização de listas grandes.
+- Processamento pesado em Web Workers.
+- Cancelamento de tarefas.
+- Liberação de recursos.
+- Limpeza de listeners.
+- Controle de URLs temporárias.
+- Tratamento de memória.
+- Carregamento progressivo de imagens.
+
+Não faça refatoração destrutiva. Preserve as interfaces públicas necessárias e migre os dados existentes com segurança.
+
+---
+
+# 11. TESTES E CORREÇÕES OBRIGATÓRIAS
+
+Não considere o projeto concluído apenas porque a interface abre.
+
+A suíte atual cobre algumas funções auxiliares, mas precisa ser ampliada.
+
+Há um teste de SHA-256 cujo título menciona diferenças após o limite de 32 MB, mas os arquivos utilizados no teste possuem apenas cinco bytes. Esse teste não comprova o comportamento para arquivos grandes.
+
+Corrija isso.
+
+## Hash SHA-256
+
+Teste:
+
+- Arquivo vazio.
+- Vetores de referência conhecidos.
+- Arquivos pequenos.
+- Arquivos com tamanho irregular.
+- Limites de blocos.
+- Arquivos acima de 32 MB.
+- Arquivos acima de 100 MB.
+- Alteração apenas no final do arquivo.
+- Comparação com implementação confiável.
+
+Implemente progresso e cancelamento quando necessário.
+
+## Testes de importação
+
+Teste:
+
+- Importação de um arquivo.
+- Importação múltipla.
+- Importação de pastas.
+- Duplicatas.
+- Arquivos inválidos.
+- Falhas individuais.
+- Persistência.
+- Recuperação após reiniciar.
+- Atualização automática da biblioteca.
+
+## Testes do player
+
+Teste:
+
+- Play.
+- Pause.
+- Próxima.
+- Anterior.
+- Fila.
+- Aleatório.
+- Repetição.
+- Crossfade real.
+- Troca rápida de faixas.
+- Arquivo inválido.
+- Recuperação após erro.
+
+## Testes de segurança
+
+Teste:
+
+- PIN inválido.
+- Tentativas excessivas.
+- Download não autorizado.
+- Upload não autorizado.
+- Sessão expirada.
+- Arquivos acima do limite.
+- Nome de arquivo malicioso.
+- Integridade do arquivo.
+- Concorrência.
+
+Crie testes de integração e de interface para os fluxos principais.
+
+---
+
+# 12. IDENTIDADE VISUAL E PERSONALIZAÇÃO
+
+Preserve a identidade do NEXUS MEDIA.
+
+Mantenha os temas existentes, incluindo Dark Romance e Johan Liebert, mas refine sua implementação.
+
+A interface deverá apresentar:
+
+- Tipografia consistente.
+- Espaçamento padronizado.
+- Ícones coerentes.
+- Animações suaves.
+- Capas com boa apresentação.
+- Hierarquia visual clara.
+- Estados de carregamento.
+- Estados vazios.
+- Mensagens de erro úteis.
+- Feedback visual para ações.
+- Menus consistentes.
+- Transições bem trabalhadas.
+
+Não transforme o aplicativo em uma coleção de cartões gigantes.
+
+Utilize a organização visual do vídeo como referência, equilibrando densidade de informações e legibilidade.
+
+O usuário deve conseguir visualizar muitas músicas sem desperdiçar espaço.
+
+## Desktop
+
+- Aproveitar a largura da tela.
+- Navegação lateral quando apropriado.
+- Listas densas e organizadas.
+- Mini player persistente.
+- Atalhos de teclado.
+- Layout adaptável.
+
+## Mobile
+
+- Navegação confortável.
+- Botões adequados para toque.
+- Player expandido.
+- Mini player fixo.
+- Listas otimizadas.
+- Menus acessíveis.
+- Gestos quando fizerem sentido.
+- Boa adaptação a diferentes resoluções.
+
+Não basta diminuir a versão desktop. A experiência mobile precisa ser projetada de maneira própria.
+
+---
+
+# 13. ANALYTICS E RECURSOS INTELIGENTES
+
+Aprimore a área de Analytics existente.
+
+Apresente estatísticas reais:
+
+- Total de músicas.
+- Total de artistas.
+- Total de álbuns.
+- Espaço ocupado.
+- Músicas mais reproduzidas.
+- Artistas mais reproduzidos.
+- Gêneros mais frequentes.
+- Tempo total de reprodução.
+- Histórico.
+- Evolução de utilização.
+
+Não invente dados.
+
+Implemente sugestões inteligentes baseadas apenas nas informações disponíveis na biblioteca e no histórico local.
+
+---
+
+# 14. BACKUP E RESTAURAÇÃO
+
+Crie um sistema confiável de backup.
+
+Permita:
+
+- Exportar biblioteca.
+- Exportar playlists.
+- Exportar configurações.
+- Exportar metadados.
+- Importar backup.
+- Restaurar dados.
+- Validar integridade.
+- Detectar conflitos.
+
+O backup dos registros da biblioteca não deve ser confundido com o backup dos arquivos de áudio originais.
+
+Explique claramente o que está incluído em cada modalidade.
+
+Nunca substitua dados existentes sem apresentar uma confirmação e uma estratégia de recuperação.
+
+---
+
+# 15. DOCUMENTAÇÃO E CONFIGURAÇÃO
+
+O README atual ainda está muito próximo de um modelo genérico de projeto.
+
+Substitua-o por documentação completa do NEXUS MEDIA.
+
+Inclua:
+
+- Visão geral.
+- Tecnologias.
+- Pré-requisitos.
+- Instalação.
+- Desenvolvimento.
+- Build.
+- Testes.
+- Execução do servidor.
+- Configuração de transferência.
+- Configuração PWA.
+- Armazenamento.
+- Compatibilidade.
+- Limitações.
+- Estrutura de pastas.
+- Guia de contribuição.
+
+Documente os recursos nativos separadamente dos recursos disponíveis no navegador.
+
+---
+
+# 16. REGRAS INEGOCIÁVEIS DE DESENVOLVIMENTO
+
+1. Analise o projeto inteiro antes de modificar arquivos.
+2. Não recrie o aplicativo do zero.
+3. Não remova funcionalidades existentes sem justificativa.
+4. Não substitua funcionalidades reais por botões decorativos.
+5. Não utilize dados fictícios para simular funcionamento.
+6. Não deixe ações sem implementação.
+7. Não use atalhos que comprometam segurança.
+8. Não destrua a biblioteca ou as configurações existentes.
+9. Não faça migrações de dados sem estratégia de compatibilidade.
+10. Não declare uma integração nativa concluída se ela não estiver implementada.
+11. Não declare testes aprovados sem executá-los.
+12. Não ignore erros de TypeScript, build ou console.
+13. Não esconda limitações técnicas.
+14. Não carregue arquivos grandes inteiros na memória sem necessidade.
+15. Não bloqueie a interface durante tarefas pesadas.
+16. Não deixe a importação depender de uma segunda ação manual.
+17. Não confunda download com importação.
+18. Não permita que uma falha individual interrompa todo um lote.
+19. Não apague arquivos originais sem confirmação.
+20. Preserve a identidade visual do NEXUS MEDIA.
+
+---
+
+# 17. PLANO DE EXECUÇÃO
+
+Execute o trabalho em fases, mas entregue a implementação integrada.
+
+**FASE 1 — Auditoria e preparação**
+
+- Analisar todos os arquivos.
+- Identificar dependências.
+- Mapear funcionalidades.
+- Identificar erros.
+- Criar plano de alterações.
+- Preservar dados e recursos existentes.
+
+**FASE 2 — Interface e experiência**
+
+- Recriar a organização visual inspirada no vídeo.
+- Implementar navegação.
+- Reformular Para você.
+- Reformular Faixas.
+- Reformular Playlists.
+- Reformular Pastas.
+- Implementar Álbuns, Artistas e Gêneros.
+- Mini player e player expandido.
+- Adaptar desktop e mobile.
+
+**FASE 3 — Biblioteca e importação**
+
+- Corrigir importação automática.
+- Eliminar a etapa manual desnecessária.
+- Implementar importação múltipla.
+- Implementar importação de pastas.
+- Melhorar metadados.
+- Detectar duplicatas.
+- Corrigir persistência.
+- Melhorar atualização automática.
+
+**FASE 4 — Reprodução**
+
+- Corrigir motor de áudio.
+- Implementar fila.
+- Implementar crossfade real.
+- Equalizador.
+- Visualizador.
+- Letras.
+- Reprodução em segundo plano quando suportada.
+
+**FASE 5 — Módulos adicionais**
+
+- Conversor.
+- Galeria.
+- Documentos.
+- Gerenciador de arquivos.
+- Transferência.
+- Analytics.
+- Backup.
+
+**FASE 6 — Segurança e integrações**
+
+- Corrigir transferência LAN.
+- Implementar autorização.
+- Revisar armazenamento.
+- Implementar integrações Android e iOS reais, se fizerem parte do escopo de entrega.
+
+**FASE 7 — Desempenho e testes**
+
+- Refatorar NexusContext.
+- Otimizar renderizações.
+- Implementar Workers.
+- Corrigir testes.
+- Criar testes de integração.
+- Validar segurança.
+- Verificar memória e desempenho.
+
+**FASE 8 — Entrega**
+
+- Executar lint.
+- Executar testes.
+- Executar build de produção.
+- Corrigir todos os erros encontrados.
+- Verificar os principais fluxos.
+- Atualizar documentação.
+- Entregar o projeto completo.
+
+---
+
+# 18. CRITÉRIOS DE ACEITAÇÃO
+
+O trabalho só será considerado concluído quando os seguintes requisitos forem comprovados:
+
+- A interface principal apresenta a organização e a experiência do vídeo.
+- O NEXUS MEDIA mantém sua identidade própria.
+- Importar uma música já a adiciona automaticamente à biblioteca.
+- Não é necessário baixar e depois adicionar manualmente uma música local.
+- Importar várias músicas funciona.
+- Importar pastas funciona dentro das limitações reais da plataforma.
+- A biblioteca persiste após reiniciar.
+- Playlists e favoritos persistem.
+- O mini player permanece acessível durante a navegação.
+- O player expandido funciona corretamente.
+- A fila de reprodução funciona.
+- O crossfade é realmente uma transição entre duas músicas.
+- Equalizador e visualizador funcionam.
+- Conversões utilizam codificadores reais.
+- A transferência possui controles de segurança adequados.
+- Recursos nativos são implementados de verdade ou identificados como indisponíveis.
+- Não existem botões principais sem ação.
+- Não existem erros críticos de build.
+- Os testes relevantes foram executados.
+- O aplicativo funciona em diferentes tamanhos de tela.
+- Os dados existentes são preservados.
+
+---
+
+# 19. RESULTADO FINAL ESPERADO
+
+Quero que o NEXUS MEDIA se torne um aplicativo multimídia profissional, com a mesma lógica de utilização, organização e experiência visual do aplicativo apresentado no vídeo, mas com todos os recursos exclusivos planejados para o NEXUS.
+
+A interface deve ser familiar, elegante, rápida e intuitiva.
+
+A biblioteca deve funcionar de maneira automática.
+
+O usuário deve conseguir selecionar uma música e começar a ouvi-la sem passar por etapas desnecessárias.
+
+O player deve ser completo e confiável.
+
+Os módulos adicionais devem estar integrados, e não parecer ferramentas isoladas.
+
+O aplicativo deve ter uma arquitetura preparada para crescer, sem acumular problemas técnicos.
+
+**PRIORIDADE MÁXIMA: EXPERIÊNCIA DO VÍDEO + IMPORTAÇÃO AUTOMÁTICA + PLAYER PROFISSIONAL + BIBLIOTECA CONFIÁVEL + SEGURANÇA + DESEMPENHO.**
+
+Não faça apenas uma reformulação visual. Faça uma evolução real do produto.
+
+Antes de finalizar, apresente um relatório contendo:
+
+1. Problemas encontrados.
+2. Problemas corrigidos.
+3. Funcionalidades implementadas.
+4. Funcionalidades que já existiam e foram preservadas.
+5. Arquivos modificados.
+6. Testes executados e seus resultados.
+7. Resultado do build.
+8. Limitações que ainda dependem de APIs, permissões ou integração nativa.
+9. Melhorias que ficaram pendentes, com justificativa.
+
+Se algum recurso não puder ser implementado corretamente, explique o motivo e não o apresente como concluído.
+
+**ENTREGUE UM NEXUS MEDIA FUNCIONAL, COESO, TESTADO E COMPLETO — NÃO APENAS UMA DEMONSTRAÇÃO VISUAL.**
