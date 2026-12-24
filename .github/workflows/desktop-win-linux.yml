@@ -1,0 +1,70 @@
+name: Build NEXUS MEDIA Desktop (Windows & Linux)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main, master ]
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies & build web bundle
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Install Electron & build Windows .exe
+        shell: bash
+        run: |
+          node -e "const fs=require('fs'); const p=JSON.parse(fs.readFileSync('package.json','utf8')); p.main='electron/main.cjs'; fs.writeFileSync('package.json', JSON.stringify(p,null,2));"
+          npm install --no-save --legacy-peer-deps electron electron-builder
+          npx electron-builder --win --x64 --config electron-builder.json --publish never
+
+      - name: Upload Windows EXE artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-media-windows-exe
+          path: release/*.exe
+
+  build-linux:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install dependencies & build web bundle
+        run: |
+          npm install --legacy-peer-deps
+          npm run build
+
+      - name: Install Electron & build Linux AppImage and DEB
+        run: |
+          node -e "const fs=require('fs'); const p=JSON.parse(fs.readFileSync('package.json','utf8')); p.main='electron/main.cjs'; fs.writeFileSync('package.json', JSON.stringify(p,null,2));"
+          npm install --no-save --legacy-peer-deps electron electron-builder
+          npx electron-builder --linux --x64 --config electron-builder.json --publish never
+
+      - name: Upload Linux artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: nexus-media-linux
+          path: |
+            release/*.AppImage
+            release/*.deb

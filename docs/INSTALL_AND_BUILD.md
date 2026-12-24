@@ -91,3 +91,24 @@ No Xcode:
 2. Em **Signing & Capabilities**, selecione seu **Team** (Apple Developer) e ative **Background Modes → Audio, AirPlay, and Picture in Picture**.
 3. Opcional: adicione **App Groups** (`group.app.nexusmedia.local`) para Share Extension / WidgetKit.
 4. Escolha **Product → Archive** para enviar ao TestFlight ou App Store Connect.
+
+---
+
+## 4. Empacotamento Desktop — Windows (`.exe`) & Linux (`.AppImage` / `.deb`)
+
+O projeto inclui um shell **Electron** seguro (`electron/main.cjs` + `electron-builder.json`) que serve `dist/` localmente na porta fixa `127.0.0.1:41783` (mantendo biblioteca, playlists, EQ e PIN persistentes entre reinicializações).
+
+### Automático via GitHub Actions
+Ao enviar o projeto para o GitHub, o workflow `.github/workflows/desktop-win-linux.yml` gera dois artefatos na aba **Actions**:
+- **`nexus-media-windows-exe`** — instalador NSIS (`*-nsis.exe`) e versão portátil (`*-portable.exe`).
+- **`nexus-media-linux`** — pacotes `*.AppImage` e `*.deb`.
+
+### Local (PC)
+```bash
+npm install --legacy-peer-deps
+npm run build
+npm install --no-save --legacy-peer-deps electron electron-builder
+npx electron-builder --win --x64 --config electron-builder.json --publish never
+# ou Linux:
+npx electron-builder --linux --x64 --config electron-builder.json --publish never
+```
