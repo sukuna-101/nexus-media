@@ -96,10 +96,16 @@ function startStaticServer() {
 function createWindow(appUrl) {
   Menu.setApplicationMenu(null);
 
-  const iconCandidates = [
-    path.join(DIST_DIR, 'pwa-512x512.png'),
-    path.join(__dirname, '..', 'public', 'pwa-512x512.png'),
-  ];
+  const iconCandidates = process.platform === 'win32'
+    ? [
+        path.join(__dirname, 'icon.ico'),
+        path.join(DIST_DIR, 'pwa-512x512.png'),
+        path.join(__dirname, '..', 'public', 'pwa-512x512.png'),
+      ]
+    : [
+        path.join(DIST_DIR, 'pwa-512x512.png'),
+        path.join(__dirname, '..', 'public', 'pwa-512x512.png'),
+      ];
   const iconPath = iconCandidates.find((p) => fs.existsSync(p));
 
   const win = new BrowserWindow({

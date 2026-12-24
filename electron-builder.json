@@ -12,7 +12,8 @@
     "!node_modules/**"
   ],
   "win": {
-    "icon": "public/pwa-512x512.png",
+    "icon": "electron/icon.ico",
+    "signExecutable": false,
     "target": [
       {
         "target": "nsis",
@@ -22,14 +23,17 @@
         "target": "portable",
         "arch": ["x64"]
       }
-    ],
-    "artifactName": "NEXUS-MEDIA-${version}-${arch}-${target}.${ext}"
+    ]
   },
   "nsis": {
+    "artifactName": "NEXUS-MEDIA-Setup-${version}-${arch}.${ext}",
     "oneClick": false,
     "allowToChangeInstallationDirectory": true,
     "createDesktopShortcut": true,
     "createStartMenuShortcut": true
+  },
+  "portable": {
+    "artifactName": "NEXUS-MEDIA-Portable-${version}-${arch}.${ext}"
   },
   "linux": {
     "icon": "public/pwa-512x512.png",
